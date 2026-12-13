@@ -1,0 +1,16 @@
+# Temperature-point files generated during Tg scan
+# T(K) restart_file data_file
+513 restart.tg_513K pmma_tg_513K.data
+493 restart.tg_493K pmma_tg_493K.data
+473 restart.tg_473K pmma_tg_473K.data
+453 restart.tg_453K pmma_tg_453K.data
+433 restart.tg_433K pmma_tg_433K.data
+413 restart.tg_413K pmma_tg_413K.data
+393 restart.tg_393K pmma_tg_393K.data
+373 restart.tg_373K pmma_tg_373K.data
+353 restart.tg_353K pmma_tg_353K.data
+333 restart.tg_333K pmma_tg_333K.data
+313 restart.tg_313K pmma_tg_313K.data
+293 restart.tg_293K pmma_tg_293K.data
+273 restart.tg_273K pmma_tg_273K.data
+253 restart.tg_253K pmma_tg_253K.data

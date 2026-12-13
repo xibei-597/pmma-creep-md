@@ -1,0 +1,134 @@
+# ============================================================
+# 08v_creep_343K_z_152.5MPa.in
+# Constant-stress tensile creep simulation for PMMA at 343 K.
+# Axial direction: z
+# Tensile stress: 152.5 MPa
+#
+# Reads the shared 343 K post-NPT restart from the parent directory.
+#
+# Usage (z-axis, 152.5 MPa axial tensile stress, 5 ns hold):
+#   mpiexec -np 168 lmp \
+#       -var restart_in ../restart.equil_343K_1ns \
+#       -var ff_file ../ff_params.inc \
+#       -var job_tag creep_343K_z_152.5MPa \
+#       -in 08v_creep_343K_z_152.5MPa.in
+#
+# For a different creep duration, override creep_steps:
+#   mpiexec -np 168 lmp \
+#       -var creep_steps 10000000 \
+#       -var restart_in ../restart.equil_343K_1ns \
+#       -var ff_file ../ff_params.inc \
+#       -var job_tag creep_343K_z_152.5MPa \
+#       -in 08v_creep_343K_z_152.5MPa.in
+#
+# Stress convention:
+#   LAMMPS fix npt takes pressures in atm, with positive = compressive.
+#   For a tensile axial stress sigma > 0 the axial pressure target is
+#   -sigma. Conversion: 1 MPa = 9.8692326671601 atm.
+# ============================================================
+
+# ---- Controls ----
+variable        restart_in        index ../restart.equil_343K_1ns
+variable        ff_file           index ../ff_params.inc
+variable        load_axis         index 3
+variable        target_temp       index 343.0
+variable        target_press      index 1.0
+variable        axial_stress_MPa  index 152.5
+variable        creep_steps       index 5000000       # 5 ns
+variable        thermo_every      index 1000
+variable        sample_every      index 100
+variable        dump_every        index 50000
+variable        job_tag           index creep_343K_z_152.5MPa
+
+# MPa -> atm; tensile sigma maps to a NEGATIVE pressure target.
+variable        MPa_to_atm        equal 9.8692326671601
+variable        axial_press       equal -v_axial_stress_MPa*v_MPa_to_atm
+
+# ---- Initialization ----
+units           real
+atom_style      full
+dimension       3
+boundary        p p p
+
+read_restart    ${restart_in}
+reset_timestep  0
+
+# ---- Force field ----
+pair_style      lj/cut/coul/long 10.0
+pair_modify     mix geometric
+bond_style      harmonic
+angle_style     harmonic
+dihedral_style  opls
+improper_style  cvff
+kspace_style    pppm 1e-5
+special_bonds   lj/coul 0.0 0.0 0.5
+
+include         ${ff_file}
+
+# ---- Settings ----
+neighbor        4.0 bin
+neigh_modify    delay 0 every 1 check yes
+comm_modify     cutoff 14.0
+timestep        1.0
+
+thermo          ${thermo_every}
+thermo_style    custom step temp press pxx pyy pzz lx ly lz vol density pe ke etotal
+thermo_modify   flush yes
+
+# Strain reference = box at start of creep hold.
+variable        Lx0 equal $(lx)
+variable        Ly0 equal $(ly)
+variable        Lz0 equal $(lz)
+variable        eps_x equal (lx-v_Lx0)/v_Lx0
+variable        eps_y equal (ly-v_Ly0)/v_Ly0
+variable        eps_z equal (lz-v_Lz0)/v_Lz0
+
+variable        out_time    equal time
+variable        out_temp    equal temp
+variable        out_pxx     equal pxx
+variable        out_pyy     equal pyy
+variable        out_pzz     equal pzz
+variable        out_lx      equal lx
+variable        out_ly      equal ly
+variable        out_lz      equal lz
+variable        out_density equal density
+
+print "=== Creep start: ${job_tag}, axis=${load_axis}, sigma=${axial_stress_MPa} MPa ==="
+print "=== npt axial pressure target = $(v_axial_press) atm (negative = tensile) ==="
+print "=== T=${target_temp} K, lateral P=${target_press} atm, creep_steps=${creep_steps} ==="
+
+# z-axis uniaxial tensile creep:
+# axial z pressure = -sigma, lateral x/y pressure = 1 atm.
+fix creep_box all npt temp ${target_temp} ${target_temp} 100.0 &
+    x ${target_press} ${target_press} 1000.0 &
+    y ${target_press} ${target_press} 1000.0 &
+    z ${axial_press} ${axial_press} 1000.0 couple none
+
+variable        axial_strain equal v_eps_z
+variable        stress_gpa   equal -(pzz)*0.000101325
+variable        lat1_strain  equal v_eps_x
+variable        lat2_strain  equal v_eps_y
+
+dump            dump_creep all custom ${dump_every} ${job_tag}.lammpstrj id mol type x y z
+
+fix             cs_out all ave/time 1 ${sample_every} ${sample_every} &
+                v_out_time v_axial_strain v_stress_gpa v_out_temp &
+                v_out_pxx v_out_pyy v_out_pzz &
+                v_out_lx v_out_ly v_out_lz v_out_density &
+                v_lat1_strain v_lat2_strain &
+                file ${job_tag}_creep.dat &
+                title1 "# step time_fs axial_strain axial_stress_GPa temp_K pxx_atm pyy_atm pzz_atm lx_A ly_A lz_A density_g_cm3 lat1_strain lat2_strain" &
+                title2 "# rows are block averages of the preceding sample_every timesteps"
+
+run             ${creep_steps}
+
+unfix           cs_out
+unfix           creep_box
+undump          dump_creep
+
+write_restart   restart.${job_tag}_final
+write_data      ${job_tag}_final.data
+
+print "=== Creep complete: ${job_tag} ==="
+print "Creep curve: ${job_tag}_creep.dat  (axial_strain vs time_fs)"
+print "Creep compliance J(t) = axial_strain(t) / ${axial_stress_MPa} MPa"

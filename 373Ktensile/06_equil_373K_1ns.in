@@ -1,0 +1,69 @@
+# ============================================================
+# 06_equil_373K_1ns.in
+# 1 ns NPT relaxation of PMMA at 373 K / 1 atm.
+#
+# Produces a single equilibrated restart (restart.equil_373K_1ns) that
+# is then reused by BOTH the tensile-to-0.2-strain script (07_*) and
+# the constant-stress creep script (08_*), so the relaxation only runs
+# once.
+#
+# Usage:
+#   mpiexec -np 168 lmp \
+#       -var restart_in restart.tg_373K \
+#       -var ff_file ./ff_params.inc \
+#       -in 06_equil_373K_1ns.in
+# ============================================================
+
+# ---- Controls ----
+variable        restart_in    index restart.tg_373K
+variable        ff_file       index ./ff_params.inc
+variable        target_temp   index 373.0
+variable        target_press  index 1.0
+variable        equil_steps   index 1000000       # 1 ns at 1 fs/step
+variable        thermo_every  index 1000
+variable        job_tag       index equil_373K_1ns
+
+# ---- Initialization ----
+units           real
+atom_style      full
+dimension       3
+boundary        p p p
+
+read_restart    ${restart_in}
+reset_timestep  0
+
+# ---- Force field ----
+pair_style      lj/cut/coul/long 10.0
+pair_modify     mix geometric
+bond_style      harmonic
+angle_style     harmonic
+dihedral_style  opls
+improper_style  cvff
+kspace_style    pppm 1e-5
+special_bonds   lj/coul 0.0 0.0 0.5
+
+include         ${ff_file}
+
+# ---- Settings ----
+neighbor        4.0 bin
+neigh_modify    delay 0 every 1 check yes
+comm_modify     cutoff 14.0
+timestep        1.0
+
+thermo          ${thermo_every}
+thermo_style    custom step temp press pxx pyy pzz lx ly lz vol density pe ke etotal
+thermo_modify   flush yes
+
+print "=== ${job_tag}: 1 ns NPT relaxation at ${target_temp} K / ${target_press} atm ==="
+
+fix             eq all npt temp ${target_temp} ${target_temp} 100.0 &
+                aniso ${target_press} ${target_press} 1000.0
+
+run             ${equil_steps}
+
+unfix           eq
+
+write_restart   restart.${job_tag}
+write_data      ${job_tag}.data
+
+print "=== Equilibration complete: restart.${job_tag} ==="

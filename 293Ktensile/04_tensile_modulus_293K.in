@@ -1,0 +1,188 @@
+# ============================================================
+# 04_tensile_modulus_293K.in
+# Small-strain uniaxial tensile test for PMMA near room temperature.
+#
+# Default workflow:
+#   1. read the 293 K restart written during the Tg scan
+#   2. relax residual stress at 293 K and 1 atm
+#   3. apply a small uniaxial tensile strain along x / y / z
+#   4. write stress-strain data for modulus fitting
+#
+# Typical usage on the cluster (7 nodes x 24 cores = 168 MPI ranks):
+#   mpiexec -np 168 lmp \
+#       -var restart_in restart.tg_293K \
+#       -var load_axis 3 \
+#       -var ff_file ff_params.inc \
+#       -var job_tag tensile_293K_z \
+#       -in 04_tensile_modulus_293K.in
+#
+# Current default:
+#   load_axis = 3   for z-direction tensile loading
+# Then post-process with:
+#   python analyze_tensile_modulus.py tensile_293K_z_stress_strain.dat
+# ============================================================
+
+# ---- Test controls ----
+variable        restart_in      index restart.tg_293K
+variable        ff_file         index ff_params.inc
+variable        load_axis       index 3
+variable        target_temp     index 293.0
+variable        target_press    index 1.0
+variable        equil_steps     index 1000000
+# deform_steps: 500000 fs * 1e-7/fs = 0.05 = 5% end strain.
+# Note that analyze_tensile_modulus.py still defaults to --max-strain 0.02,
+# so by default the post-processing fit will only use the initial 0-2% region
+# unless you explicitly widen the fitting window.
+variable        deform_steps    index 500000
+variable        strain_rate     index 1.0e-7
+variable        thermo_every    index 1000
+variable        sample_every    index 100
+variable        dump_every      index 10000
+variable        job_tag         index tensile_293K_z
+
+# ---- Initialization ----
+units           real
+atom_style      full
+dimension       3
+boundary        p p p
+
+# ---- Read the equilibrated 293 K state ----
+read_restart    ${restart_in}
+reset_timestep  0
+
+# ---- Force field styles ----
+pair_style      lj/cut/coul/long 10.0
+pair_modify     mix geometric
+bond_style      harmonic
+angle_style     harmonic
+dihedral_style  opls
+improper_style  cvff
+kspace_style    pppm 1e-5
+special_bonds   lj/coul 0.0 0.0 0.5
+
+# ---- Force field parameters ----
+include         ${ff_file}
+
+# ---- Settings ----
+neighbor        4.0 bin
+neigh_modify    delay 0 every 1 check yes
+comm_modify     cutoff 14.0
+timestep        1.0
+
+thermo          ${thermo_every}
+thermo_style    custom step temp press pxx pyy pzz lx ly lz vol density pe ke etotal
+thermo_modify   flush yes
+
+# NOTE: we intentionally do NOT use compute temp/deform here. fix deform below
+# uses remap x (the default), which does not add a streaming velocity to atom
+# velocities, so LAMMPS' default thermo_temp and thermo_press computes already
+# report the correct thermal temperature and stress at this strain rate
+# (~1e8/s is ~5000x smaller than thermal velocity; the bias correction is
+# negligible and would in fact be wrong under remap x).
+
+print "=== Tensile test start: ${job_tag} ==="
+print "=== restart=${restart_in}, axis_id=${load_axis} (1=x, 2=y, 3=z), T=${target_temp} K, P=${target_press} atm ==="
+print "=== strain_rate=${strain_rate} 1/fs, deform_steps=${deform_steps} ==="
+
+# ============================================================
+# Step 1: short NPT relaxation at 293 K
+# ============================================================
+fix             pre_eq all npt temp ${target_temp} ${target_temp} 100.0 &
+                aniso ${target_press} ${target_press} 1000.0
+
+run             ${equil_steps}
+
+unfix           pre_eq
+
+write_restart   restart.${job_tag}_equil
+
+# Freeze the post-equilibration box lengths as the strain reference.
+# (No explicit run 0 is needed: $(lx) reads the current box state directly,
+#  and a zero-step run with no active integrator would just emit a warning.)
+variable        Lx0 equal $(lx)
+variable        Ly0 equal $(ly)
+variable        Lz0 equal $(lz)
+
+# Engineering strain along each box axis (instantaneous; block-averaged below).
+variable        eps_x equal (lx-v_Lx0)/v_Lx0
+variable        eps_y equal (ly-v_Ly0)/v_Ly0
+variable        eps_z equal (lz-v_Lz0)/v_Lz0
+
+# Wrap thermo keywords as equal-style variables so fix ave/time below can
+# include them in the block-averaged stress-strain file. fix ave/time only
+# accepts compute / fix / variable references, not bare thermo keywords.
+variable        out_time    equal time
+variable        out_temp    equal temp
+variable        out_pxx     equal pxx
+variable        out_pyy     equal pyy
+variable        out_pzz     equal pzz
+variable        out_lx      equal lx
+variable        out_ly      equal ly
+variable        out_lz      equal lz
+variable        out_density equal density
+
+# Axis-dependent loading setup.
+if "${load_axis} < 1 || ${load_axis} > 3" then &
+   "print 'ERROR: load_axis must be 1 (x), 2 (y), or 3 (z)'" &
+   "quit 1"
+
+if "${load_axis} == 1" then &
+   "fix lateral all npt temp ${target_temp} ${target_temp} 100.0 y ${target_press} ${target_press} 1000.0 z ${target_press} ${target_press} 1000.0 couple none" &
+   "fix deform_box all deform 1 x erate ${strain_rate} units box remap x" &
+   "variable axial_strain equal v_eps_x" &
+   "variable stress_gpa equal -(pxx)*0.000101325" &
+   "variable lat1_strain equal v_eps_y" &
+   "variable lat2_strain equal v_eps_z"
+
+if "${load_axis} == 2" then &
+   "fix lateral all npt temp ${target_temp} ${target_temp} 100.0 x ${target_press} ${target_press} 1000.0 z ${target_press} ${target_press} 1000.0 couple none" &
+   "fix deform_box all deform 1 y erate ${strain_rate} units box remap x" &
+   "variable axial_strain equal v_eps_y" &
+   "variable stress_gpa equal -(pyy)*0.000101325" &
+   "variable lat1_strain equal v_eps_x" &
+   "variable lat2_strain equal v_eps_z"
+
+if "${load_axis} == 3" then &
+   "fix lateral all npt temp ${target_temp} ${target_temp} 100.0 x ${target_press} ${target_press} 1000.0 y ${target_press} ${target_press} 1000.0 couple none" &
+   "fix deform_box all deform 1 z erate ${strain_rate} units box remap x" &
+   "variable axial_strain equal v_eps_z" &
+   "variable stress_gpa equal -(pzz)*0.000101325" &
+   "variable lat1_strain equal v_eps_x" &
+   "variable lat2_strain equal v_eps_y"
+
+# ---- Output for modulus fitting ----
+dump            dump_load all custom ${dump_every} ${job_tag}.lammpstrj id mol type x y z
+
+# Block-average ALL 13 output columns over ${sample_every} steps and write
+# directly to the stress-strain file. Using fix ave/time's file keyword ensures
+#   (a) no "fake zero" first row -- the file is only written after one full
+#       averaging window has completed, so the first row already has real data;
+#   (b) every row has mutually consistent averaged values -- no mixing of
+#       block-averaged and instantaneous quantities within the same row, so
+#       cross-checks like axial_stress_GPa ~ -pxx_atm * 0.000101325 will hold
+#       up to floating-point rounding.
+fix             ss_out all ave/time 1 ${sample_every} ${sample_every} &
+                v_out_time v_axial_strain v_stress_gpa v_out_temp &
+                v_out_pxx v_out_pyy v_out_pzz &
+                v_out_lx v_out_ly v_out_lz v_out_density &
+                v_lat1_strain v_lat2_strain &
+                file ${job_tag}_stress_strain.dat &
+                title1 "# step time_fs axial_strain axial_stress_GPa temp_K pxx_atm pyy_atm pzz_atm lx_A ly_A lz_A density_g_cm3 lat1_strain lat2_strain" &
+                title2 "# each row block-averages the preceding sample_every timesteps ending at 'step'"
+
+# ============================================================
+# Step 2: small-strain uniaxial tensile loading
+# ============================================================
+run             ${deform_steps}
+
+unfix           ss_out
+unfix           deform_box
+unfix           lateral
+undump          dump_load
+
+write_restart   restart.${job_tag}_final
+write_data      ${job_tag}_final.data
+
+print "=== Tensile test completed: ${job_tag} ==="
+print "Stress-strain file: ${job_tag}_stress_strain.dat"
+print "Post-process: python analyze_tensile_modulus.py ${job_tag}_stress_strain.dat"

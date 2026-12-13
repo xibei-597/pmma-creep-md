@@ -1,0 +1,64 @@
+# ============================================================
+# 02a_finalize_600K.in
+# Finalize a stopped 600 K relax run from the latest checkpoint.
+#
+# Default input checkpoint:
+#   restart.chk_equil600K.a
+#
+# Change restart_in below to restart.chk_equil600K.b if needed.
+#
+# This script does not continue the long equilibration. It only:
+#   1. reads the latest checkpoint restart
+#   2. performs run 0 for a clean thermo snapshot
+#   3. writes the standard final outputs
+#
+# Run this script from inside the lammps directory.
+#   cd lammps
+# Usage: mpiexec -np 112 lmp -in 02a_finalize_600K.in
+# ============================================================
+
+# ---- Finalize controls ----
+variable        restart_in string restart.chk_equil600K.a
+
+# ---- Initialization ----
+units           real
+atom_style      full
+dimension       3
+boundary        p p p
+
+# ---- Read the latest 600 K checkpoint ----
+read_restart    ${restart_in}
+
+# ---- Force field styles ----
+pair_style      lj/cut/coul/long 10.0
+pair_modify     mix geometric
+bond_style      harmonic
+angle_style     harmonic
+dihedral_style  opls
+improper_style  cvff
+kspace_style    pppm 1e-5
+special_bonds   lj/coul 0.0 0.0 0.5
+
+# ---- Force field parameters ----
+include         ff_params.inc
+
+# ---- Settings ----
+neighbor        4.0 bin
+neigh_modify    delay 0 every 1 check yes
+comm_modify     cutoff 20.0
+timestep        1.0
+
+thermo          1
+thermo_style    custom step temp pe ke etotal press vol density lx ly lz
+
+print "=== Finalizing 600 K run from ${restart_in} ==="
+
+# Rebuild neighbor lists and print one clean thermo record.
+run             0
+
+# ---- Save standard final outputs ----
+write_data      pmma_equil_600K.data
+write_restart   restart.equil_600K
+
+print "=== Finalization completed ==="
+print "=== Wrote pmma_equil_600K.data and restart.equil_600K ==="

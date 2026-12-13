@@ -1,0 +1,25 @@
+# Large simulation files (not stored here, see README)
+*.lammpstrj
+*.data
+restart.*
+*.npy
+*.npz
+
+# Unpublished creep data (available on request)
+*_creep.dat
+paper_data/creep_curves*
+paper_data/conditions_used.csv
+
+# LAMMPS and cluster logs
+log.lammps
+*.log
+slurm-*
+
+# Python and temporary files
+__pycache__/
+.pytest_cache/
+*.pyc
+*.tmp
+*.partial
+results/
+/type_i_ii_md_mechanism_v1/data/

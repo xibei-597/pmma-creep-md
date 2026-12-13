@@ -1,0 +1,17 @@
+{
+  "condition": "MD_373K_150MPa",
+  "chains": [41, 13, 27],
+  "main_end_ps": 396,
+  "diagnostic_end_ps": 410,
+  "windows_ps": {"baseline": [20, 40], "pre_acceleration": [330, 350], "late_pre_onset": [376, 396], "transition": [398, 410]},
+  "correlation_windows_ps": {"early": [20, 150], "middle": [220, 350], "late": [352, 396]},
+  "increments_ps": [2, 10],
+  "correlation_max_lag_ps": 20,
+  "coupling_interval_ps": 10,
+  "coupling_start_ps": 20,
+  "coupling_lag_ps": [-20, -18, -16, -14, -12, -10, -8, -6, -4, -2, 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20],
+  "raw_audit_times_ps": [0, 30, 352, 396, 410],
+  "region_policy": "Use every unique physical interval from steps 1/2; collapse duplicated primary/legacy roles. Do not select regions using side-group results.",
+  "rotor_policy": "Keep all three hydrogen IDs fixed. Report tagged first-harmonic correlation and threefold symmetry correlation separately. C3 alone cannot detect 120-degree jumps.",
+  "inference_policy": "Descriptive, non-equilibrium finite-window analysis. No independent-replicate p-values, no fitted relaxation times, no true transition rates, no causal or chemical-scission claims. Positive coupling lag means side-group interval precedes backbone interval; intervals overlap when absolute lag is less than 10 ps."
+}

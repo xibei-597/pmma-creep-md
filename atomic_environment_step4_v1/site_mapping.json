@@ -1,0 +1,7288 @@
+{
+  "sites": [
+    {
+      "molecule_id": 41,
+      "source_site_index0": 350,
+      "backbone_index_1based": 702,
+      "anchor_atom_id": 605254,
+      "heavy_atom_ids": [
+        605251,
+        605254,
+        605255,
+        605259,
+        605260,
+        605261,
+        605262
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 351,
+      "backbone_index_1based": 704,
+      "anchor_atom_id": 605269,
+      "heavy_atom_ids": [
+        605266,
+        605269,
+        605270,
+        605274,
+        605275,
+        605276,
+        605277
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 352,
+      "backbone_index_1based": 706,
+      "anchor_atom_id": 605284,
+      "heavy_atom_ids": [
+        605281,
+        605284,
+        605285,
+        605289,
+        605290,
+        605291,
+        605292
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 353,
+      "backbone_index_1based": 708,
+      "anchor_atom_id": 605299,
+      "heavy_atom_ids": [
+        605296,
+        605299,
+        605300,
+        605304,
+        605305,
+        605306,
+        605307
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 354,
+      "backbone_index_1based": 710,
+      "anchor_atom_id": 605314,
+      "heavy_atom_ids": [
+        605311,
+        605314,
+        605315,
+        605319,
+        605320,
+        605321,
+        605322
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 355,
+      "backbone_index_1based": 712,
+      "anchor_atom_id": 605329,
+      "heavy_atom_ids": [
+        605326,
+        605329,
+        605330,
+        605334,
+        605335,
+        605336,
+        605337
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 356,
+      "backbone_index_1based": 714,
+      "anchor_atom_id": 605344,
+      "heavy_atom_ids": [
+        605341,
+        605344,
+        605345,
+        605349,
+        605350,
+        605351,
+        605352
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 357,
+      "backbone_index_1based": 716,
+      "anchor_atom_id": 605359,
+      "heavy_atom_ids": [
+        605356,
+        605359,
+        605360,
+        605364,
+        605365,
+        605366,
+        605367
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 358,
+      "backbone_index_1based": 718,
+      "anchor_atom_id": 605374,
+      "heavy_atom_ids": [
+        605371,
+        605374,
+        605375,
+        605379,
+        605380,
+        605381,
+        605382
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 359,
+      "backbone_index_1based": 720,
+      "anchor_atom_id": 605389,
+      "heavy_atom_ids": [
+        605386,
+        605389,
+        605390,
+        605394,
+        605395,
+        605396,
+        605397
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 360,
+      "backbone_index_1based": 722,
+      "anchor_atom_id": 605404,
+      "heavy_atom_ids": [
+        605401,
+        605404,
+        605405,
+        605409,
+        605410,
+        605411,
+        605412
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 361,
+      "backbone_index_1based": 724,
+      "anchor_atom_id": 605419,
+      "heavy_atom_ids": [
+        605416,
+        605419,
+        605420,
+        605424,
+        605425,
+        605426,
+        605427
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 362,
+      "backbone_index_1based": 726,
+      "anchor_atom_id": 605434,
+      "heavy_atom_ids": [
+        605431,
+        605434,
+        605435,
+        605439,
+        605440,
+        605441,
+        605442
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 363,
+      "backbone_index_1based": 728,
+      "anchor_atom_id": 605449,
+      "heavy_atom_ids": [
+        605446,
+        605449,
+        605450,
+        605454,
+        605455,
+        605456,
+        605457
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 364,
+      "backbone_index_1based": 730,
+      "anchor_atom_id": 605464,
+      "heavy_atom_ids": [
+        605461,
+        605464,
+        605465,
+        605469,
+        605470,
+        605471,
+        605472
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 365,
+      "backbone_index_1based": 732,
+      "anchor_atom_id": 605479,
+      "heavy_atom_ids": [
+        605476,
+        605479,
+        605480,
+        605484,
+        605485,
+        605486,
+        605487
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 366,
+      "backbone_index_1based": 734,
+      "anchor_atom_id": 605494,
+      "heavy_atom_ids": [
+        605491,
+        605494,
+        605495,
+        605499,
+        605500,
+        605501,
+        605502
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 367,
+      "backbone_index_1based": 736,
+      "anchor_atom_id": 605509,
+      "heavy_atom_ids": [
+        605506,
+        605509,
+        605510,
+        605514,
+        605515,
+        605516,
+        605517
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 368,
+      "backbone_index_1based": 738,
+      "anchor_atom_id": 605524,
+      "heavy_atom_ids": [
+        605521,
+        605524,
+        605525,
+        605529,
+        605530,
+        605531,
+        605532
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 369,
+      "backbone_index_1based": 740,
+      "anchor_atom_id": 605539,
+      "heavy_atom_ids": [
+        605536,
+        605539,
+        605540,
+        605544,
+        605545,
+        605546,
+        605547
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 370,
+      "backbone_index_1based": 742,
+      "anchor_atom_id": 605554,
+      "heavy_atom_ids": [
+        605551,
+        605554,
+        605555,
+        605559,
+        605560,
+        605561,
+        605562
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 371,
+      "backbone_index_1based": 744,
+      "anchor_atom_id": 605569,
+      "heavy_atom_ids": [
+        605566,
+        605569,
+        605570,
+        605574,
+        605575,
+        605576,
+        605577
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 372,
+      "backbone_index_1based": 746,
+      "anchor_atom_id": 605584,
+      "heavy_atom_ids": [
+        605581,
+        605584,
+        605585,
+        605589,
+        605590,
+        605591,
+        605592
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 373,
+      "backbone_index_1based": 748,
+      "anchor_atom_id": 605599,
+      "heavy_atom_ids": [
+        605596,
+        605599,
+        605600,
+        605604,
+        605605,
+        605606,
+        605607
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 374,
+      "backbone_index_1based": 750,
+      "anchor_atom_id": 605614,
+      "heavy_atom_ids": [
+        605611,
+        605614,
+        605615,
+        605619,
+        605620,
+        605621,
+        605622
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 375,
+      "backbone_index_1based": 752,
+      "anchor_atom_id": 605629,
+      "heavy_atom_ids": [
+        605626,
+        605629,
+        605630,
+        605634,
+        605635,
+        605636,
+        605637
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 376,
+      "backbone_index_1based": 754,
+      "anchor_atom_id": 605644,
+      "heavy_atom_ids": [
+        605641,
+        605644,
+        605645,
+        605649,
+        605650,
+        605651,
+        605652
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 377,
+      "backbone_index_1based": 756,
+      "anchor_atom_id": 605659,
+      "heavy_atom_ids": [
+        605656,
+        605659,
+        605660,
+        605664,
+        605665,
+        605666,
+        605667
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 378,
+      "backbone_index_1based": 758,
+      "anchor_atom_id": 605674,
+      "heavy_atom_ids": [
+        605671,
+        605674,
+        605675,
+        605679,
+        605680,
+        605681,
+        605682
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 379,
+      "backbone_index_1based": 760,
+      "anchor_atom_id": 605689,
+      "heavy_atom_ids": [
+        605686,
+        605689,
+        605690,
+        605694,
+        605695,
+        605696,
+        605697
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 380,
+      "backbone_index_1based": 762,
+      "anchor_atom_id": 605704,
+      "heavy_atom_ids": [
+        605701,
+        605704,
+        605705,
+        605709,
+        605710,
+        605711,
+        605712
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 381,
+      "backbone_index_1based": 764,
+      "anchor_atom_id": 605719,
+      "heavy_atom_ids": [
+        605716,
+        605719,
+        605720,
+        605724,
+        605725,
+        605726,
+        605727
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 382,
+      "backbone_index_1based": 766,
+      "anchor_atom_id": 605734,
+      "heavy_atom_ids": [
+        605731,
+        605734,
+        605735,
+        605739,
+        605740,
+        605741,
+        605742
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 383,
+      "backbone_index_1based": 768,
+      "anchor_atom_id": 605749,
+      "heavy_atom_ids": [
+        605746,
+        605749,
+        605750,
+        605754,
+        605755,
+        605756,
+        605757
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 384,
+      "backbone_index_1based": 770,
+      "anchor_atom_id": 605764,
+      "heavy_atom_ids": [
+        605761,
+        605764,
+        605765,
+        605769,
+        605770,
+        605771,
+        605772
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 385,
+      "backbone_index_1based": 772,
+      "anchor_atom_id": 605779,
+      "heavy_atom_ids": [
+        605776,
+        605779,
+        605780,
+        605784,
+        605785,
+        605786,
+        605787
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 386,
+      "backbone_index_1based": 774,
+      "anchor_atom_id": 605794,
+      "heavy_atom_ids": [
+        605791,
+        605794,
+        605795,
+        605799,
+        605800,
+        605801,
+        605802
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 387,
+      "backbone_index_1based": 776,
+      "anchor_atom_id": 605809,
+      "heavy_atom_ids": [
+        605806,
+        605809,
+        605810,
+        605814,
+        605815,
+        605816,
+        605817
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 388,
+      "backbone_index_1based": 778,
+      "anchor_atom_id": 605824,
+      "heavy_atom_ids": [
+        605821,
+        605824,
+        605825,
+        605829,
+        605830,
+        605831,
+        605832
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 389,
+      "backbone_index_1based": 780,
+      "anchor_atom_id": 605839,
+      "heavy_atom_ids": [
+        605836,
+        605839,
+        605840,
+        605844,
+        605845,
+        605846,
+        605847
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 390,
+      "backbone_index_1based": 782,
+      "anchor_atom_id": 605854,
+      "heavy_atom_ids": [
+        605851,
+        605854,
+        605855,
+        605859,
+        605860,
+        605861,
+        605862
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 391,
+      "backbone_index_1based": 784,
+      "anchor_atom_id": 605869,
+      "heavy_atom_ids": [
+        605866,
+        605869,
+        605870,
+        605874,
+        605875,
+        605876,
+        605877
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 392,
+      "backbone_index_1based": 786,
+      "anchor_atom_id": 605884,
+      "heavy_atom_ids": [
+        605881,
+        605884,
+        605885,
+        605889,
+        605890,
+        605891,
+        605892
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 393,
+      "backbone_index_1based": 788,
+      "anchor_atom_id": 605899,
+      "heavy_atom_ids": [
+        605896,
+        605899,
+        605900,
+        605904,
+        605905,
+        605906,
+        605907
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 394,
+      "backbone_index_1based": 790,
+      "anchor_atom_id": 605914,
+      "heavy_atom_ids": [
+        605911,
+        605914,
+        605915,
+        605919,
+        605920,
+        605921,
+        605922
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 395,
+      "backbone_index_1based": 792,
+      "anchor_atom_id": 605929,
+      "heavy_atom_ids": [
+        605926,
+        605929,
+        605930,
+        605934,
+        605935,
+        605936,
+        605937
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 396,
+      "backbone_index_1based": 794,
+      "anchor_atom_id": 605944,
+      "heavy_atom_ids": [
+        605941,
+        605944,
+        605945,
+        605949,
+        605950,
+        605951,
+        605952
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 397,
+      "backbone_index_1based": 796,
+      "anchor_atom_id": 605959,
+      "heavy_atom_ids": [
+        605956,
+        605959,
+        605960,
+        605964,
+        605965,
+        605966,
+        605967
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 398,
+      "backbone_index_1based": 798,
+      "anchor_atom_id": 605974,
+      "heavy_atom_ids": [
+        605971,
+        605974,
+        605975,
+        605979,
+        605980,
+        605981,
+        605982
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 399,
+      "backbone_index_1based": 800,
+      "anchor_atom_id": 605989,
+      "heavy_atom_ids": [
+        605986,
+        605989,
+        605990,
+        605994,
+        605995,
+        605996,
+        605997
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 549,
+      "backbone_index_1based": 1100,
+      "anchor_atom_id": 608239,
+      "heavy_atom_ids": [
+        608236,
+        608239,
+        608240,
+        608244,
+        608245,
+        608246,
+        608247
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 550,
+      "backbone_index_1based": 1102,
+      "anchor_atom_id": 608254,
+      "heavy_atom_ids": [
+        608251,
+        608254,
+        608255,
+        608259,
+        608260,
+        608261,
+        608262
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 551,
+      "backbone_index_1based": 1104,
+      "anchor_atom_id": 608269,
+      "heavy_atom_ids": [
+        608266,
+        608269,
+        608270,
+        608274,
+        608275,
+        608276,
+        608277
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 552,
+      "backbone_index_1based": 1106,
+      "anchor_atom_id": 608284,
+      "heavy_atom_ids": [
+        608281,
+        608284,
+        608285,
+        608289,
+        608290,
+        608291,
+        608292
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 553,
+      "backbone_index_1based": 1108,
+      "anchor_atom_id": 608299,
+      "heavy_atom_ids": [
+        608296,
+        608299,
+        608300,
+        608304,
+        608305,
+        608306,
+        608307
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 554,
+      "backbone_index_1based": 1110,
+      "anchor_atom_id": 608314,
+      "heavy_atom_ids": [
+        608311,
+        608314,
+        608315,
+        608319,
+        608320,
+        608321,
+        608322
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 555,
+      "backbone_index_1based": 1112,
+      "anchor_atom_id": 608329,
+      "heavy_atom_ids": [
+        608326,
+        608329,
+        608330,
+        608334,
+        608335,
+        608336,
+        608337
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 556,
+      "backbone_index_1based": 1114,
+      "anchor_atom_id": 608344,
+      "heavy_atom_ids": [
+        608341,
+        608344,
+        608345,
+        608349,
+        608350,
+        608351,
+        608352
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 557,
+      "backbone_index_1based": 1116,
+      "anchor_atom_id": 608359,
+      "heavy_atom_ids": [
+        608356,
+        608359,
+        608360,
+        608364,
+        608365,
+        608366,
+        608367
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 558,
+      "backbone_index_1based": 1118,
+      "anchor_atom_id": 608374,
+      "heavy_atom_ids": [
+        608371,
+        608374,
+        608375,
+        608379,
+        608380,
+        608381,
+        608382
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 559,
+      "backbone_index_1based": 1120,
+      "anchor_atom_id": 608389,
+      "heavy_atom_ids": [
+        608386,
+        608389,
+        608390,
+        608394,
+        608395,
+        608396,
+        608397
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 560,
+      "backbone_index_1based": 1122,
+      "anchor_atom_id": 608404,
+      "heavy_atom_ids": [
+        608401,
+        608404,
+        608405,
+        608409,
+        608410,
+        608411,
+        608412
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 561,
+      "backbone_index_1based": 1124,
+      "anchor_atom_id": 608419,
+      "heavy_atom_ids": [
+        608416,
+        608419,
+        608420,
+        608424,
+        608425,
+        608426,
+        608427
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 562,
+      "backbone_index_1based": 1126,
+      "anchor_atom_id": 608434,
+      "heavy_atom_ids": [
+        608431,
+        608434,
+        608435,
+        608439,
+        608440,
+        608441,
+        608442
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 563,
+      "backbone_index_1based": 1128,
+      "anchor_atom_id": 608449,
+      "heavy_atom_ids": [
+        608446,
+        608449,
+        608450,
+        608454,
+        608455,
+        608456,
+        608457
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 564,
+      "backbone_index_1based": 1130,
+      "anchor_atom_id": 608464,
+      "heavy_atom_ids": [
+        608461,
+        608464,
+        608465,
+        608469,
+        608470,
+        608471,
+        608472
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 565,
+      "backbone_index_1based": 1132,
+      "anchor_atom_id": 608479,
+      "heavy_atom_ids": [
+        608476,
+        608479,
+        608480,
+        608484,
+        608485,
+        608486,
+        608487
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 566,
+      "backbone_index_1based": 1134,
+      "anchor_atom_id": 608494,
+      "heavy_atom_ids": [
+        608491,
+        608494,
+        608495,
+        608499,
+        608500,
+        608501,
+        608502
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 567,
+      "backbone_index_1based": 1136,
+      "anchor_atom_id": 608509,
+      "heavy_atom_ids": [
+        608506,
+        608509,
+        608510,
+        608514,
+        608515,
+        608516,
+        608517
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 568,
+      "backbone_index_1based": 1138,
+      "anchor_atom_id": 608524,
+      "heavy_atom_ids": [
+        608521,
+        608524,
+        608525,
+        608529,
+        608530,
+        608531,
+        608532
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 569,
+      "backbone_index_1based": 1140,
+      "anchor_atom_id": 608539,
+      "heavy_atom_ids": [
+        608536,
+        608539,
+        608540,
+        608544,
+        608545,
+        608546,
+        608547
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 570,
+      "backbone_index_1based": 1142,
+      "anchor_atom_id": 608554,
+      "heavy_atom_ids": [
+        608551,
+        608554,
+        608555,
+        608559,
+        608560,
+        608561,
+        608562
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 571,
+      "backbone_index_1based": 1144,
+      "anchor_atom_id": 608569,
+      "heavy_atom_ids": [
+        608566,
+        608569,
+        608570,
+        608574,
+        608575,
+        608576,
+        608577
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 572,
+      "backbone_index_1based": 1146,
+      "anchor_atom_id": 608584,
+      "heavy_atom_ids": [
+        608581,
+        608584,
+        608585,
+        608589,
+        608590,
+        608591,
+        608592
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 573,
+      "backbone_index_1based": 1148,
+      "anchor_atom_id": 608599,
+      "heavy_atom_ids": [
+        608596,
+        608599,
+        608600,
+        608604,
+        608605,
+        608606,
+        608607
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 574,
+      "backbone_index_1based": 1150,
+      "anchor_atom_id": 608614,
+      "heavy_atom_ids": [
+        608611,
+        608614,
+        608615,
+        608619,
+        608620,
+        608621,
+        608622
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 575,
+      "backbone_index_1based": 1152,
+      "anchor_atom_id": 608629,
+      "heavy_atom_ids": [
+        608626,
+        608629,
+        608630,
+        608634,
+        608635,
+        608636,
+        608637
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 576,
+      "backbone_index_1based": 1154,
+      "anchor_atom_id": 608644,
+      "heavy_atom_ids": [
+        608641,
+        608644,
+        608645,
+        608649,
+        608650,
+        608651,
+        608652
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 577,
+      "backbone_index_1based": 1156,
+      "anchor_atom_id": 608659,
+      "heavy_atom_ids": [
+        608656,
+        608659,
+        608660,
+        608664,
+        608665,
+        608666,
+        608667
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 578,
+      "backbone_index_1based": 1158,
+      "anchor_atom_id": 608674,
+      "heavy_atom_ids": [
+        608671,
+        608674,
+        608675,
+        608679,
+        608680,
+        608681,
+        608682
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 579,
+      "backbone_index_1based": 1160,
+      "anchor_atom_id": 608689,
+      "heavy_atom_ids": [
+        608686,
+        608689,
+        608690,
+        608694,
+        608695,
+        608696,
+        608697
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 580,
+      "backbone_index_1based": 1162,
+      "anchor_atom_id": 608704,
+      "heavy_atom_ids": [
+        608701,
+        608704,
+        608705,
+        608709,
+        608710,
+        608711,
+        608712
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 581,
+      "backbone_index_1based": 1164,
+      "anchor_atom_id": 608719,
+      "heavy_atom_ids": [
+        608716,
+        608719,
+        608720,
+        608724,
+        608725,
+        608726,
+        608727
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 582,
+      "backbone_index_1based": 1166,
+      "anchor_atom_id": 608734,
+      "heavy_atom_ids": [
+        608731,
+        608734,
+        608735,
+        608739,
+        608740,
+        608741,
+        608742
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 583,
+      "backbone_index_1based": 1168,
+      "anchor_atom_id": 608749,
+      "heavy_atom_ids": [
+        608746,
+        608749,
+        608750,
+        608754,
+        608755,
+        608756,
+        608757
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 584,
+      "backbone_index_1based": 1170,
+      "anchor_atom_id": 608764,
+      "heavy_atom_ids": [
+        608761,
+        608764,
+        608765,
+        608769,
+        608770,
+        608771,
+        608772
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 585,
+      "backbone_index_1based": 1172,
+      "anchor_atom_id": 608779,
+      "heavy_atom_ids": [
+        608776,
+        608779,
+        608780,
+        608784,
+        608785,
+        608786,
+        608787
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 586,
+      "backbone_index_1based": 1174,
+      "anchor_atom_id": 608794,
+      "heavy_atom_ids": [
+        608791,
+        608794,
+        608795,
+        608799,
+        608800,
+        608801,
+        608802
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 587,
+      "backbone_index_1based": 1176,
+      "anchor_atom_id": 608809,
+      "heavy_atom_ids": [
+        608806,
+        608809,
+        608810,
+        608814,
+        608815,
+        608816,
+        608817
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 588,
+      "backbone_index_1based": 1178,
+      "anchor_atom_id": 608824,
+      "heavy_atom_ids": [
+        608821,
+        608824,
+        608825,
+        608829,
+        608830,
+        608831,
+        608832
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 589,
+      "backbone_index_1based": 1180,
+      "anchor_atom_id": 608839,
+      "heavy_atom_ids": [
+        608836,
+        608839,
+        608840,
+        608844,
+        608845,
+        608846,
+        608847
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 590,
+      "backbone_index_1based": 1182,
+      "anchor_atom_id": 608854,
+      "heavy_atom_ids": [
+        608851,
+        608854,
+        608855,
+        608859,
+        608860,
+        608861,
+        608862
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 591,
+      "backbone_index_1based": 1184,
+      "anchor_atom_id": 608869,
+      "heavy_atom_ids": [
+        608866,
+        608869,
+        608870,
+        608874,
+        608875,
+        608876,
+        608877
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 592,
+      "backbone_index_1based": 1186,
+      "anchor_atom_id": 608884,
+      "heavy_atom_ids": [
+        608881,
+        608884,
+        608885,
+        608889,
+        608890,
+        608891,
+        608892
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 593,
+      "backbone_index_1based": 1188,
+      "anchor_atom_id": 608899,
+      "heavy_atom_ids": [
+        608896,
+        608899,
+        608900,
+        608904,
+        608905,
+        608906,
+        608907
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 594,
+      "backbone_index_1based": 1190,
+      "anchor_atom_id": 608914,
+      "heavy_atom_ids": [
+        608911,
+        608914,
+        608915,
+        608919,
+        608920,
+        608921,
+        608922
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 595,
+      "backbone_index_1based": 1192,
+      "anchor_atom_id": 608929,
+      "heavy_atom_ids": [
+        608926,
+        608929,
+        608930,
+        608934,
+        608935,
+        608936,
+        608937
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 596,
+      "backbone_index_1based": 1194,
+      "anchor_atom_id": 608944,
+      "heavy_atom_ids": [
+        608941,
+        608944,
+        608945,
+        608949,
+        608950,
+        608951,
+        608952
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 597,
+      "backbone_index_1based": 1196,
+      "anchor_atom_id": 608959,
+      "heavy_atom_ids": [
+        608956,
+        608959,
+        608960,
+        608964,
+        608965,
+        608966,
+        608967
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 598,
+      "backbone_index_1based": 1198,
+      "anchor_atom_id": 608974,
+      "heavy_atom_ids": [
+        608971,
+        608974,
+        608975,
+        608979,
+        608980,
+        608981,
+        608982
+      ]
+    },
+    {
+      "molecule_id": 41,
+      "source_site_index0": 599,
+      "backbone_index_1based": 1200,
+      "anchor_atom_id": 608989,
+      "heavy_atom_ids": [
+        608986,
+        608989,
+        608990,
+        608994,
+        608995,
+        608996,
+        608997
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 100,
+      "backbone_index_1based": 202,
+      "anchor_atom_id": 181504,
+      "heavy_atom_ids": [
+        181501,
+        181504,
+        181505,
+        181509,
+        181510,
+        181511,
+        181512
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 101,
+      "backbone_index_1based": 204,
+      "anchor_atom_id": 181519,
+      "heavy_atom_ids": [
+        181516,
+        181519,
+        181520,
+        181524,
+        181525,
+        181526,
+        181527
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 102,
+      "backbone_index_1based": 206,
+      "anchor_atom_id": 181534,
+      "heavy_atom_ids": [
+        181531,
+        181534,
+        181535,
+        181539,
+        181540,
+        181541,
+        181542
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 103,
+      "backbone_index_1based": 208,
+      "anchor_atom_id": 181549,
+      "heavy_atom_ids": [
+        181546,
+        181549,
+        181550,
+        181554,
+        181555,
+        181556,
+        181557
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 104,
+      "backbone_index_1based": 210,
+      "anchor_atom_id": 181564,
+      "heavy_atom_ids": [
+        181561,
+        181564,
+        181565,
+        181569,
+        181570,
+        181571,
+        181572
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 105,
+      "backbone_index_1based": 212,
+      "anchor_atom_id": 181579,
+      "heavy_atom_ids": [
+        181576,
+        181579,
+        181580,
+        181584,
+        181585,
+        181586,
+        181587
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 106,
+      "backbone_index_1based": 214,
+      "anchor_atom_id": 181594,
+      "heavy_atom_ids": [
+        181591,
+        181594,
+        181595,
+        181599,
+        181600,
+        181601,
+        181602
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 107,
+      "backbone_index_1based": 216,
+      "anchor_atom_id": 181609,
+      "heavy_atom_ids": [
+        181606,
+        181609,
+        181610,
+        181614,
+        181615,
+        181616,
+        181617
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 108,
+      "backbone_index_1based": 218,
+      "anchor_atom_id": 181624,
+      "heavy_atom_ids": [
+        181621,
+        181624,
+        181625,
+        181629,
+        181630,
+        181631,
+        181632
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 109,
+      "backbone_index_1based": 220,
+      "anchor_atom_id": 181639,
+      "heavy_atom_ids": [
+        181636,
+        181639,
+        181640,
+        181644,
+        181645,
+        181646,
+        181647
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 110,
+      "backbone_index_1based": 222,
+      "anchor_atom_id": 181654,
+      "heavy_atom_ids": [
+        181651,
+        181654,
+        181655,
+        181659,
+        181660,
+        181661,
+        181662
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 111,
+      "backbone_index_1based": 224,
+      "anchor_atom_id": 181669,
+      "heavy_atom_ids": [
+        181666,
+        181669,
+        181670,
+        181674,
+        181675,
+        181676,
+        181677
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 112,
+      "backbone_index_1based": 226,
+      "anchor_atom_id": 181684,
+      "heavy_atom_ids": [
+        181681,
+        181684,
+        181685,
+        181689,
+        181690,
+        181691,
+        181692
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 113,
+      "backbone_index_1based": 228,
+      "anchor_atom_id": 181699,
+      "heavy_atom_ids": [
+        181696,
+        181699,
+        181700,
+        181704,
+        181705,
+        181706,
+        181707
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 114,
+      "backbone_index_1based": 230,
+      "anchor_atom_id": 181714,
+      "heavy_atom_ids": [
+        181711,
+        181714,
+        181715,
+        181719,
+        181720,
+        181721,
+        181722
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 115,
+      "backbone_index_1based": 232,
+      "anchor_atom_id": 181729,
+      "heavy_atom_ids": [
+        181726,
+        181729,
+        181730,
+        181734,
+        181735,
+        181736,
+        181737
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 116,
+      "backbone_index_1based": 234,
+      "anchor_atom_id": 181744,
+      "heavy_atom_ids": [
+        181741,
+        181744,
+        181745,
+        181749,
+        181750,
+        181751,
+        181752
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 117,
+      "backbone_index_1based": 236,
+      "anchor_atom_id": 181759,
+      "heavy_atom_ids": [
+        181756,
+        181759,
+        181760,
+        181764,
+        181765,
+        181766,
+        181767
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 118,
+      "backbone_index_1based": 238,
+      "anchor_atom_id": 181774,
+      "heavy_atom_ids": [
+        181771,
+        181774,
+        181775,
+        181779,
+        181780,
+        181781,
+        181782
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 119,
+      "backbone_index_1based": 240,
+      "anchor_atom_id": 181789,
+      "heavy_atom_ids": [
+        181786,
+        181789,
+        181790,
+        181794,
+        181795,
+        181796,
+        181797
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 120,
+      "backbone_index_1based": 242,
+      "anchor_atom_id": 181804,
+      "heavy_atom_ids": [
+        181801,
+        181804,
+        181805,
+        181809,
+        181810,
+        181811,
+        181812
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 121,
+      "backbone_index_1based": 244,
+      "anchor_atom_id": 181819,
+      "heavy_atom_ids": [
+        181816,
+        181819,
+        181820,
+        181824,
+        181825,
+        181826,
+        181827
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 122,
+      "backbone_index_1based": 246,
+      "anchor_atom_id": 181834,
+      "heavy_atom_ids": [
+        181831,
+        181834,
+        181835,
+        181839,
+        181840,
+        181841,
+        181842
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 123,
+      "backbone_index_1based": 248,
+      "anchor_atom_id": 181849,
+      "heavy_atom_ids": [
+        181846,
+        181849,
+        181850,
+        181854,
+        181855,
+        181856,
+        181857
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 124,
+      "backbone_index_1based": 250,
+      "anchor_atom_id": 181864,
+      "heavy_atom_ids": [
+        181861,
+        181864,
+        181865,
+        181869,
+        181870,
+        181871,
+        181872
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 125,
+      "backbone_index_1based": 252,
+      "anchor_atom_id": 181879,
+      "heavy_atom_ids": [
+        181876,
+        181879,
+        181880,
+        181884,
+        181885,
+        181886,
+        181887
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 126,
+      "backbone_index_1based": 254,
+      "anchor_atom_id": 181894,
+      "heavy_atom_ids": [
+        181891,
+        181894,
+        181895,
+        181899,
+        181900,
+        181901,
+        181902
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 127,
+      "backbone_index_1based": 256,
+      "anchor_atom_id": 181909,
+      "heavy_atom_ids": [
+        181906,
+        181909,
+        181910,
+        181914,
+        181915,
+        181916,
+        181917
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 128,
+      "backbone_index_1based": 258,
+      "anchor_atom_id": 181924,
+      "heavy_atom_ids": [
+        181921,
+        181924,
+        181925,
+        181929,
+        181930,
+        181931,
+        181932
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 129,
+      "backbone_index_1based": 260,
+      "anchor_atom_id": 181939,
+      "heavy_atom_ids": [
+        181936,
+        181939,
+        181940,
+        181944,
+        181945,
+        181946,
+        181947
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 130,
+      "backbone_index_1based": 262,
+      "anchor_atom_id": 181954,
+      "heavy_atom_ids": [
+        181951,
+        181954,
+        181955,
+        181959,
+        181960,
+        181961,
+        181962
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 131,
+      "backbone_index_1based": 264,
+      "anchor_atom_id": 181969,
+      "heavy_atom_ids": [
+        181966,
+        181969,
+        181970,
+        181974,
+        181975,
+        181976,
+        181977
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 132,
+      "backbone_index_1based": 266,
+      "anchor_atom_id": 181984,
+      "heavy_atom_ids": [
+        181981,
+        181984,
+        181985,
+        181989,
+        181990,
+        181991,
+        181992
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 133,
+      "backbone_index_1based": 268,
+      "anchor_atom_id": 181999,
+      "heavy_atom_ids": [
+        181996,
+        181999,
+        182000,
+        182004,
+        182005,
+        182006,
+        182007
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 134,
+      "backbone_index_1based": 270,
+      "anchor_atom_id": 182014,
+      "heavy_atom_ids": [
+        182011,
+        182014,
+        182015,
+        182019,
+        182020,
+        182021,
+        182022
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 135,
+      "backbone_index_1based": 272,
+      "anchor_atom_id": 182029,
+      "heavy_atom_ids": [
+        182026,
+        182029,
+        182030,
+        182034,
+        182035,
+        182036,
+        182037
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 136,
+      "backbone_index_1based": 274,
+      "anchor_atom_id": 182044,
+      "heavy_atom_ids": [
+        182041,
+        182044,
+        182045,
+        182049,
+        182050,
+        182051,
+        182052
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 137,
+      "backbone_index_1based": 276,
+      "anchor_atom_id": 182059,
+      "heavy_atom_ids": [
+        182056,
+        182059,
+        182060,
+        182064,
+        182065,
+        182066,
+        182067
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 138,
+      "backbone_index_1based": 278,
+      "anchor_atom_id": 182074,
+      "heavy_atom_ids": [
+        182071,
+        182074,
+        182075,
+        182079,
+        182080,
+        182081,
+        182082
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 139,
+      "backbone_index_1based": 280,
+      "anchor_atom_id": 182089,
+      "heavy_atom_ids": [
+        182086,
+        182089,
+        182090,
+        182094,
+        182095,
+        182096,
+        182097
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 140,
+      "backbone_index_1based": 282,
+      "anchor_atom_id": 182104,
+      "heavy_atom_ids": [
+        182101,
+        182104,
+        182105,
+        182109,
+        182110,
+        182111,
+        182112
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 141,
+      "backbone_index_1based": 284,
+      "anchor_atom_id": 182119,
+      "heavy_atom_ids": [
+        182116,
+        182119,
+        182120,
+        182124,
+        182125,
+        182126,
+        182127
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 142,
+      "backbone_index_1based": 286,
+      "anchor_atom_id": 182134,
+      "heavy_atom_ids": [
+        182131,
+        182134,
+        182135,
+        182139,
+        182140,
+        182141,
+        182142
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 143,
+      "backbone_index_1based": 288,
+      "anchor_atom_id": 182149,
+      "heavy_atom_ids": [
+        182146,
+        182149,
+        182150,
+        182154,
+        182155,
+        182156,
+        182157
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 144,
+      "backbone_index_1based": 290,
+      "anchor_atom_id": 182164,
+      "heavy_atom_ids": [
+        182161,
+        182164,
+        182165,
+        182169,
+        182170,
+        182171,
+        182172
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 145,
+      "backbone_index_1based": 292,
+      "anchor_atom_id": 182179,
+      "heavy_atom_ids": [
+        182176,
+        182179,
+        182180,
+        182184,
+        182185,
+        182186,
+        182187
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 146,
+      "backbone_index_1based": 294,
+      "anchor_atom_id": 182194,
+      "heavy_atom_ids": [
+        182191,
+        182194,
+        182195,
+        182199,
+        182200,
+        182201,
+        182202
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 147,
+      "backbone_index_1based": 296,
+      "anchor_atom_id": 182209,
+      "heavy_atom_ids": [
+        182206,
+        182209,
+        182210,
+        182214,
+        182215,
+        182216,
+        182217
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 148,
+      "backbone_index_1based": 298,
+      "anchor_atom_id": 182224,
+      "heavy_atom_ids": [
+        182221,
+        182224,
+        182225,
+        182229,
+        182230,
+        182231,
+        182232
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 149,
+      "backbone_index_1based": 300,
+      "anchor_atom_id": 182239,
+      "heavy_atom_ids": [
+        182236,
+        182239,
+        182240,
+        182244,
+        182245,
+        182246,
+        182247
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 899,
+      "backbone_index_1based": 1800,
+      "anchor_atom_id": 193489,
+      "heavy_atom_ids": [
+        193486,
+        193489,
+        193490,
+        193494,
+        193495,
+        193496,
+        193497
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 900,
+      "backbone_index_1based": 1802,
+      "anchor_atom_id": 193504,
+      "heavy_atom_ids": [
+        193501,
+        193504,
+        193505,
+        193509,
+        193510,
+        193511,
+        193512
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 901,
+      "backbone_index_1based": 1804,
+      "anchor_atom_id": 193519,
+      "heavy_atom_ids": [
+        193516,
+        193519,
+        193520,
+        193524,
+        193525,
+        193526,
+        193527
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 902,
+      "backbone_index_1based": 1806,
+      "anchor_atom_id": 193534,
+      "heavy_atom_ids": [
+        193531,
+        193534,
+        193535,
+        193539,
+        193540,
+        193541,
+        193542
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 903,
+      "backbone_index_1based": 1808,
+      "anchor_atom_id": 193549,
+      "heavy_atom_ids": [
+        193546,
+        193549,
+        193550,
+        193554,
+        193555,
+        193556,
+        193557
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 904,
+      "backbone_index_1based": 1810,
+      "anchor_atom_id": 193564,
+      "heavy_atom_ids": [
+        193561,
+        193564,
+        193565,
+        193569,
+        193570,
+        193571,
+        193572
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 905,
+      "backbone_index_1based": 1812,
+      "anchor_atom_id": 193579,
+      "heavy_atom_ids": [
+        193576,
+        193579,
+        193580,
+        193584,
+        193585,
+        193586,
+        193587
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 906,
+      "backbone_index_1based": 1814,
+      "anchor_atom_id": 193594,
+      "heavy_atom_ids": [
+        193591,
+        193594,
+        193595,
+        193599,
+        193600,
+        193601,
+        193602
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 907,
+      "backbone_index_1based": 1816,
+      "anchor_atom_id": 193609,
+      "heavy_atom_ids": [
+        193606,
+        193609,
+        193610,
+        193614,
+        193615,
+        193616,
+        193617
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 908,
+      "backbone_index_1based": 1818,
+      "anchor_atom_id": 193624,
+      "heavy_atom_ids": [
+        193621,
+        193624,
+        193625,
+        193629,
+        193630,
+        193631,
+        193632
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 909,
+      "backbone_index_1based": 1820,
+      "anchor_atom_id": 193639,
+      "heavy_atom_ids": [
+        193636,
+        193639,
+        193640,
+        193644,
+        193645,
+        193646,
+        193647
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 910,
+      "backbone_index_1based": 1822,
+      "anchor_atom_id": 193654,
+      "heavy_atom_ids": [
+        193651,
+        193654,
+        193655,
+        193659,
+        193660,
+        193661,
+        193662
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 911,
+      "backbone_index_1based": 1824,
+      "anchor_atom_id": 193669,
+      "heavy_atom_ids": [
+        193666,
+        193669,
+        193670,
+        193674,
+        193675,
+        193676,
+        193677
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 912,
+      "backbone_index_1based": 1826,
+      "anchor_atom_id": 193684,
+      "heavy_atom_ids": [
+        193681,
+        193684,
+        193685,
+        193689,
+        193690,
+        193691,
+        193692
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 913,
+      "backbone_index_1based": 1828,
+      "anchor_atom_id": 193699,
+      "heavy_atom_ids": [
+        193696,
+        193699,
+        193700,
+        193704,
+        193705,
+        193706,
+        193707
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 914,
+      "backbone_index_1based": 1830,
+      "anchor_atom_id": 193714,
+      "heavy_atom_ids": [
+        193711,
+        193714,
+        193715,
+        193719,
+        193720,
+        193721,
+        193722
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 915,
+      "backbone_index_1based": 1832,
+      "anchor_atom_id": 193729,
+      "heavy_atom_ids": [
+        193726,
+        193729,
+        193730,
+        193734,
+        193735,
+        193736,
+        193737
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 916,
+      "backbone_index_1based": 1834,
+      "anchor_atom_id": 193744,
+      "heavy_atom_ids": [
+        193741,
+        193744,
+        193745,
+        193749,
+        193750,
+        193751,
+        193752
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 917,
+      "backbone_index_1based": 1836,
+      "anchor_atom_id": 193759,
+      "heavy_atom_ids": [
+        193756,
+        193759,
+        193760,
+        193764,
+        193765,
+        193766,
+        193767
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 918,
+      "backbone_index_1based": 1838,
+      "anchor_atom_id": 193774,
+      "heavy_atom_ids": [
+        193771,
+        193774,
+        193775,
+        193779,
+        193780,
+        193781,
+        193782
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 919,
+      "backbone_index_1based": 1840,
+      "anchor_atom_id": 193789,
+      "heavy_atom_ids": [
+        193786,
+        193789,
+        193790,
+        193794,
+        193795,
+        193796,
+        193797
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 920,
+      "backbone_index_1based": 1842,
+      "anchor_atom_id": 193804,
+      "heavy_atom_ids": [
+        193801,
+        193804,
+        193805,
+        193809,
+        193810,
+        193811,
+        193812
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 921,
+      "backbone_index_1based": 1844,
+      "anchor_atom_id": 193819,
+      "heavy_atom_ids": [
+        193816,
+        193819,
+        193820,
+        193824,
+        193825,
+        193826,
+        193827
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 922,
+      "backbone_index_1based": 1846,
+      "anchor_atom_id": 193834,
+      "heavy_atom_ids": [
+        193831,
+        193834,
+        193835,
+        193839,
+        193840,
+        193841,
+        193842
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 923,
+      "backbone_index_1based": 1848,
+      "anchor_atom_id": 193849,
+      "heavy_atom_ids": [
+        193846,
+        193849,
+        193850,
+        193854,
+        193855,
+        193856,
+        193857
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 924,
+      "backbone_index_1based": 1850,
+      "anchor_atom_id": 193864,
+      "heavy_atom_ids": [
+        193861,
+        193864,
+        193865,
+        193869,
+        193870,
+        193871,
+        193872
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 925,
+      "backbone_index_1based": 1852,
+      "anchor_atom_id": 193879,
+      "heavy_atom_ids": [
+        193876,
+        193879,
+        193880,
+        193884,
+        193885,
+        193886,
+        193887
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 926,
+      "backbone_index_1based": 1854,
+      "anchor_atom_id": 193894,
+      "heavy_atom_ids": [
+        193891,
+        193894,
+        193895,
+        193899,
+        193900,
+        193901,
+        193902
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 927,
+      "backbone_index_1based": 1856,
+      "anchor_atom_id": 193909,
+      "heavy_atom_ids": [
+        193906,
+        193909,
+        193910,
+        193914,
+        193915,
+        193916,
+        193917
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 928,
+      "backbone_index_1based": 1858,
+      "anchor_atom_id": 193924,
+      "heavy_atom_ids": [
+        193921,
+        193924,
+        193925,
+        193929,
+        193930,
+        193931,
+        193932
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 929,
+      "backbone_index_1based": 1860,
+      "anchor_atom_id": 193939,
+      "heavy_atom_ids": [
+        193936,
+        193939,
+        193940,
+        193944,
+        193945,
+        193946,
+        193947
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 930,
+      "backbone_index_1based": 1862,
+      "anchor_atom_id": 193954,
+      "heavy_atom_ids": [
+        193951,
+        193954,
+        193955,
+        193959,
+        193960,
+        193961,
+        193962
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 931,
+      "backbone_index_1based": 1864,
+      "anchor_atom_id": 193969,
+      "heavy_atom_ids": [
+        193966,
+        193969,
+        193970,
+        193974,
+        193975,
+        193976,
+        193977
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 932,
+      "backbone_index_1based": 1866,
+      "anchor_atom_id": 193984,
+      "heavy_atom_ids": [
+        193981,
+        193984,
+        193985,
+        193989,
+        193990,
+        193991,
+        193992
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 933,
+      "backbone_index_1based": 1868,
+      "anchor_atom_id": 193999,
+      "heavy_atom_ids": [
+        193996,
+        193999,
+        194000,
+        194004,
+        194005,
+        194006,
+        194007
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 934,
+      "backbone_index_1based": 1870,
+      "anchor_atom_id": 194014,
+      "heavy_atom_ids": [
+        194011,
+        194014,
+        194015,
+        194019,
+        194020,
+        194021,
+        194022
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 935,
+      "backbone_index_1based": 1872,
+      "anchor_atom_id": 194029,
+      "heavy_atom_ids": [
+        194026,
+        194029,
+        194030,
+        194034,
+        194035,
+        194036,
+        194037
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 936,
+      "backbone_index_1based": 1874,
+      "anchor_atom_id": 194044,
+      "heavy_atom_ids": [
+        194041,
+        194044,
+        194045,
+        194049,
+        194050,
+        194051,
+        194052
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 937,
+      "backbone_index_1based": 1876,
+      "anchor_atom_id": 194059,
+      "heavy_atom_ids": [
+        194056,
+        194059,
+        194060,
+        194064,
+        194065,
+        194066,
+        194067
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 938,
+      "backbone_index_1based": 1878,
+      "anchor_atom_id": 194074,
+      "heavy_atom_ids": [
+        194071,
+        194074,
+        194075,
+        194079,
+        194080,
+        194081,
+        194082
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 939,
+      "backbone_index_1based": 1880,
+      "anchor_atom_id": 194089,
+      "heavy_atom_ids": [
+        194086,
+        194089,
+        194090,
+        194094,
+        194095,
+        194096,
+        194097
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 940,
+      "backbone_index_1based": 1882,
+      "anchor_atom_id": 194104,
+      "heavy_atom_ids": [
+        194101,
+        194104,
+        194105,
+        194109,
+        194110,
+        194111,
+        194112
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 941,
+      "backbone_index_1based": 1884,
+      "anchor_atom_id": 194119,
+      "heavy_atom_ids": [
+        194116,
+        194119,
+        194120,
+        194124,
+        194125,
+        194126,
+        194127
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 942,
+      "backbone_index_1based": 1886,
+      "anchor_atom_id": 194134,
+      "heavy_atom_ids": [
+        194131,
+        194134,
+        194135,
+        194139,
+        194140,
+        194141,
+        194142
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 943,
+      "backbone_index_1based": 1888,
+      "anchor_atom_id": 194149,
+      "heavy_atom_ids": [
+        194146,
+        194149,
+        194150,
+        194154,
+        194155,
+        194156,
+        194157
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 944,
+      "backbone_index_1based": 1890,
+      "anchor_atom_id": 194164,
+      "heavy_atom_ids": [
+        194161,
+        194164,
+        194165,
+        194169,
+        194170,
+        194171,
+        194172
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 945,
+      "backbone_index_1based": 1892,
+      "anchor_atom_id": 194179,
+      "heavy_atom_ids": [
+        194176,
+        194179,
+        194180,
+        194184,
+        194185,
+        194186,
+        194187
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 946,
+      "backbone_index_1based": 1894,
+      "anchor_atom_id": 194194,
+      "heavy_atom_ids": [
+        194191,
+        194194,
+        194195,
+        194199,
+        194200,
+        194201,
+        194202
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 947,
+      "backbone_index_1based": 1896,
+      "anchor_atom_id": 194209,
+      "heavy_atom_ids": [
+        194206,
+        194209,
+        194210,
+        194214,
+        194215,
+        194216,
+        194217
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 948,
+      "backbone_index_1based": 1898,
+      "anchor_atom_id": 194224,
+      "heavy_atom_ids": [
+        194221,
+        194224,
+        194225,
+        194229,
+        194230,
+        194231,
+        194232
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 949,
+      "backbone_index_1based": 1900,
+      "anchor_atom_id": 194239,
+      "heavy_atom_ids": [
+        194236,
+        194239,
+        194240,
+        194244,
+        194245,
+        194246,
+        194247
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 150,
+      "backbone_index_1based": 302,
+      "anchor_atom_id": 182254,
+      "heavy_atom_ids": [
+        182251,
+        182254,
+        182255,
+        182259,
+        182260,
+        182261,
+        182262
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 151,
+      "backbone_index_1based": 304,
+      "anchor_atom_id": 182269,
+      "heavy_atom_ids": [
+        182266,
+        182269,
+        182270,
+        182274,
+        182275,
+        182276,
+        182277
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 152,
+      "backbone_index_1based": 306,
+      "anchor_atom_id": 182284,
+      "heavy_atom_ids": [
+        182281,
+        182284,
+        182285,
+        182289,
+        182290,
+        182291,
+        182292
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 153,
+      "backbone_index_1based": 308,
+      "anchor_atom_id": 182299,
+      "heavy_atom_ids": [
+        182296,
+        182299,
+        182300,
+        182304,
+        182305,
+        182306,
+        182307
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 154,
+      "backbone_index_1based": 310,
+      "anchor_atom_id": 182314,
+      "heavy_atom_ids": [
+        182311,
+        182314,
+        182315,
+        182319,
+        182320,
+        182321,
+        182322
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 155,
+      "backbone_index_1based": 312,
+      "anchor_atom_id": 182329,
+      "heavy_atom_ids": [
+        182326,
+        182329,
+        182330,
+        182334,
+        182335,
+        182336,
+        182337
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 156,
+      "backbone_index_1based": 314,
+      "anchor_atom_id": 182344,
+      "heavy_atom_ids": [
+        182341,
+        182344,
+        182345,
+        182349,
+        182350,
+        182351,
+        182352
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 157,
+      "backbone_index_1based": 316,
+      "anchor_atom_id": 182359,
+      "heavy_atom_ids": [
+        182356,
+        182359,
+        182360,
+        182364,
+        182365,
+        182366,
+        182367
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 158,
+      "backbone_index_1based": 318,
+      "anchor_atom_id": 182374,
+      "heavy_atom_ids": [
+        182371,
+        182374,
+        182375,
+        182379,
+        182380,
+        182381,
+        182382
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 159,
+      "backbone_index_1based": 320,
+      "anchor_atom_id": 182389,
+      "heavy_atom_ids": [
+        182386,
+        182389,
+        182390,
+        182394,
+        182395,
+        182396,
+        182397
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 160,
+      "backbone_index_1based": 322,
+      "anchor_atom_id": 182404,
+      "heavy_atom_ids": [
+        182401,
+        182404,
+        182405,
+        182409,
+        182410,
+        182411,
+        182412
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 161,
+      "backbone_index_1based": 324,
+      "anchor_atom_id": 182419,
+      "heavy_atom_ids": [
+        182416,
+        182419,
+        182420,
+        182424,
+        182425,
+        182426,
+        182427
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 162,
+      "backbone_index_1based": 326,
+      "anchor_atom_id": 182434,
+      "heavy_atom_ids": [
+        182431,
+        182434,
+        182435,
+        182439,
+        182440,
+        182441,
+        182442
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 163,
+      "backbone_index_1based": 328,
+      "anchor_atom_id": 182449,
+      "heavy_atom_ids": [
+        182446,
+        182449,
+        182450,
+        182454,
+        182455,
+        182456,
+        182457
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 164,
+      "backbone_index_1based": 330,
+      "anchor_atom_id": 182464,
+      "heavy_atom_ids": [
+        182461,
+        182464,
+        182465,
+        182469,
+        182470,
+        182471,
+        182472
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 165,
+      "backbone_index_1based": 332,
+      "anchor_atom_id": 182479,
+      "heavy_atom_ids": [
+        182476,
+        182479,
+        182480,
+        182484,
+        182485,
+        182486,
+        182487
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 166,
+      "backbone_index_1based": 334,
+      "anchor_atom_id": 182494,
+      "heavy_atom_ids": [
+        182491,
+        182494,
+        182495,
+        182499,
+        182500,
+        182501,
+        182502
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 167,
+      "backbone_index_1based": 336,
+      "anchor_atom_id": 182509,
+      "heavy_atom_ids": [
+        182506,
+        182509,
+        182510,
+        182514,
+        182515,
+        182516,
+        182517
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 168,
+      "backbone_index_1based": 338,
+      "anchor_atom_id": 182524,
+      "heavy_atom_ids": [
+        182521,
+        182524,
+        182525,
+        182529,
+        182530,
+        182531,
+        182532
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 169,
+      "backbone_index_1based": 340,
+      "anchor_atom_id": 182539,
+      "heavy_atom_ids": [
+        182536,
+        182539,
+        182540,
+        182544,
+        182545,
+        182546,
+        182547
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 170,
+      "backbone_index_1based": 342,
+      "anchor_atom_id": 182554,
+      "heavy_atom_ids": [
+        182551,
+        182554,
+        182555,
+        182559,
+        182560,
+        182561,
+        182562
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 171,
+      "backbone_index_1based": 344,
+      "anchor_atom_id": 182569,
+      "heavy_atom_ids": [
+        182566,
+        182569,
+        182570,
+        182574,
+        182575,
+        182576,
+        182577
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 172,
+      "backbone_index_1based": 346,
+      "anchor_atom_id": 182584,
+      "heavy_atom_ids": [
+        182581,
+        182584,
+        182585,
+        182589,
+        182590,
+        182591,
+        182592
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 173,
+      "backbone_index_1based": 348,
+      "anchor_atom_id": 182599,
+      "heavy_atom_ids": [
+        182596,
+        182599,
+        182600,
+        182604,
+        182605,
+        182606,
+        182607
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 174,
+      "backbone_index_1based": 350,
+      "anchor_atom_id": 182614,
+      "heavy_atom_ids": [
+        182611,
+        182614,
+        182615,
+        182619,
+        182620,
+        182621,
+        182622
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 175,
+      "backbone_index_1based": 352,
+      "anchor_atom_id": 182629,
+      "heavy_atom_ids": [
+        182626,
+        182629,
+        182630,
+        182634,
+        182635,
+        182636,
+        182637
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 176,
+      "backbone_index_1based": 354,
+      "anchor_atom_id": 182644,
+      "heavy_atom_ids": [
+        182641,
+        182644,
+        182645,
+        182649,
+        182650,
+        182651,
+        182652
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 177,
+      "backbone_index_1based": 356,
+      "anchor_atom_id": 182659,
+      "heavy_atom_ids": [
+        182656,
+        182659,
+        182660,
+        182664,
+        182665,
+        182666,
+        182667
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 178,
+      "backbone_index_1based": 358,
+      "anchor_atom_id": 182674,
+      "heavy_atom_ids": [
+        182671,
+        182674,
+        182675,
+        182679,
+        182680,
+        182681,
+        182682
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 179,
+      "backbone_index_1based": 360,
+      "anchor_atom_id": 182689,
+      "heavy_atom_ids": [
+        182686,
+        182689,
+        182690,
+        182694,
+        182695,
+        182696,
+        182697
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 180,
+      "backbone_index_1based": 362,
+      "anchor_atom_id": 182704,
+      "heavy_atom_ids": [
+        182701,
+        182704,
+        182705,
+        182709,
+        182710,
+        182711,
+        182712
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 181,
+      "backbone_index_1based": 364,
+      "anchor_atom_id": 182719,
+      "heavy_atom_ids": [
+        182716,
+        182719,
+        182720,
+        182724,
+        182725,
+        182726,
+        182727
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 182,
+      "backbone_index_1based": 366,
+      "anchor_atom_id": 182734,
+      "heavy_atom_ids": [
+        182731,
+        182734,
+        182735,
+        182739,
+        182740,
+        182741,
+        182742
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 183,
+      "backbone_index_1based": 368,
+      "anchor_atom_id": 182749,
+      "heavy_atom_ids": [
+        182746,
+        182749,
+        182750,
+        182754,
+        182755,
+        182756,
+        182757
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 184,
+      "backbone_index_1based": 370,
+      "anchor_atom_id": 182764,
+      "heavy_atom_ids": [
+        182761,
+        182764,
+        182765,
+        182769,
+        182770,
+        182771,
+        182772
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 185,
+      "backbone_index_1based": 372,
+      "anchor_atom_id": 182779,
+      "heavy_atom_ids": [
+        182776,
+        182779,
+        182780,
+        182784,
+        182785,
+        182786,
+        182787
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 186,
+      "backbone_index_1based": 374,
+      "anchor_atom_id": 182794,
+      "heavy_atom_ids": [
+        182791,
+        182794,
+        182795,
+        182799,
+        182800,
+        182801,
+        182802
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 187,
+      "backbone_index_1based": 376,
+      "anchor_atom_id": 182809,
+      "heavy_atom_ids": [
+        182806,
+        182809,
+        182810,
+        182814,
+        182815,
+        182816,
+        182817
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 188,
+      "backbone_index_1based": 378,
+      "anchor_atom_id": 182824,
+      "heavy_atom_ids": [
+        182821,
+        182824,
+        182825,
+        182829,
+        182830,
+        182831,
+        182832
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 189,
+      "backbone_index_1based": 380,
+      "anchor_atom_id": 182839,
+      "heavy_atom_ids": [
+        182836,
+        182839,
+        182840,
+        182844,
+        182845,
+        182846,
+        182847
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 190,
+      "backbone_index_1based": 382,
+      "anchor_atom_id": 182854,
+      "heavy_atom_ids": [
+        182851,
+        182854,
+        182855,
+        182859,
+        182860,
+        182861,
+        182862
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 191,
+      "backbone_index_1based": 384,
+      "anchor_atom_id": 182869,
+      "heavy_atom_ids": [
+        182866,
+        182869,
+        182870,
+        182874,
+        182875,
+        182876,
+        182877
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 192,
+      "backbone_index_1based": 386,
+      "anchor_atom_id": 182884,
+      "heavy_atom_ids": [
+        182881,
+        182884,
+        182885,
+        182889,
+        182890,
+        182891,
+        182892
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 193,
+      "backbone_index_1based": 388,
+      "anchor_atom_id": 182899,
+      "heavy_atom_ids": [
+        182896,
+        182899,
+        182900,
+        182904,
+        182905,
+        182906,
+        182907
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 194,
+      "backbone_index_1based": 390,
+      "anchor_atom_id": 182914,
+      "heavy_atom_ids": [
+        182911,
+        182914,
+        182915,
+        182919,
+        182920,
+        182921,
+        182922
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 195,
+      "backbone_index_1based": 392,
+      "anchor_atom_id": 182929,
+      "heavy_atom_ids": [
+        182926,
+        182929,
+        182930,
+        182934,
+        182935,
+        182936,
+        182937
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 196,
+      "backbone_index_1based": 394,
+      "anchor_atom_id": 182944,
+      "heavy_atom_ids": [
+        182941,
+        182944,
+        182945,
+        182949,
+        182950,
+        182951,
+        182952
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 197,
+      "backbone_index_1based": 396,
+      "anchor_atom_id": 182959,
+      "heavy_atom_ids": [
+        182956,
+        182959,
+        182960,
+        182964,
+        182965,
+        182966,
+        182967
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 198,
+      "backbone_index_1based": 398,
+      "anchor_atom_id": 182974,
+      "heavy_atom_ids": [
+        182971,
+        182974,
+        182975,
+        182979,
+        182980,
+        182981,
+        182982
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 199,
+      "backbone_index_1based": 400,
+      "anchor_atom_id": 182989,
+      "heavy_atom_ids": [
+        182986,
+        182989,
+        182990,
+        182994,
+        182995,
+        182996,
+        182997
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 615,
+      "backbone_index_1based": 1232,
+      "anchor_atom_id": 189229,
+      "heavy_atom_ids": [
+        189226,
+        189229,
+        189230,
+        189234,
+        189235,
+        189236,
+        189237
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 616,
+      "backbone_index_1based": 1234,
+      "anchor_atom_id": 189244,
+      "heavy_atom_ids": [
+        189241,
+        189244,
+        189245,
+        189249,
+        189250,
+        189251,
+        189252
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 617,
+      "backbone_index_1based": 1236,
+      "anchor_atom_id": 189259,
+      "heavy_atom_ids": [
+        189256,
+        189259,
+        189260,
+        189264,
+        189265,
+        189266,
+        189267
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 618,
+      "backbone_index_1based": 1238,
+      "anchor_atom_id": 189274,
+      "heavy_atom_ids": [
+        189271,
+        189274,
+        189275,
+        189279,
+        189280,
+        189281,
+        189282
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 619,
+      "backbone_index_1based": 1240,
+      "anchor_atom_id": 189289,
+      "heavy_atom_ids": [
+        189286,
+        189289,
+        189290,
+        189294,
+        189295,
+        189296,
+        189297
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 620,
+      "backbone_index_1based": 1242,
+      "anchor_atom_id": 189304,
+      "heavy_atom_ids": [
+        189301,
+        189304,
+        189305,
+        189309,
+        189310,
+        189311,
+        189312
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 621,
+      "backbone_index_1based": 1244,
+      "anchor_atom_id": 189319,
+      "heavy_atom_ids": [
+        189316,
+        189319,
+        189320,
+        189324,
+        189325,
+        189326,
+        189327
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 622,
+      "backbone_index_1based": 1246,
+      "anchor_atom_id": 189334,
+      "heavy_atom_ids": [
+        189331,
+        189334,
+        189335,
+        189339,
+        189340,
+        189341,
+        189342
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 623,
+      "backbone_index_1based": 1248,
+      "anchor_atom_id": 189349,
+      "heavy_atom_ids": [
+        189346,
+        189349,
+        189350,
+        189354,
+        189355,
+        189356,
+        189357
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 624,
+      "backbone_index_1based": 1250,
+      "anchor_atom_id": 189364,
+      "heavy_atom_ids": [
+        189361,
+        189364,
+        189365,
+        189369,
+        189370,
+        189371,
+        189372
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 625,
+      "backbone_index_1based": 1252,
+      "anchor_atom_id": 189379,
+      "heavy_atom_ids": [
+        189376,
+        189379,
+        189380,
+        189384,
+        189385,
+        189386,
+        189387
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 626,
+      "backbone_index_1based": 1254,
+      "anchor_atom_id": 189394,
+      "heavy_atom_ids": [
+        189391,
+        189394,
+        189395,
+        189399,
+        189400,
+        189401,
+        189402
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 627,
+      "backbone_index_1based": 1256,
+      "anchor_atom_id": 189409,
+      "heavy_atom_ids": [
+        189406,
+        189409,
+        189410,
+        189414,
+        189415,
+        189416,
+        189417
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 628,
+      "backbone_index_1based": 1258,
+      "anchor_atom_id": 189424,
+      "heavy_atom_ids": [
+        189421,
+        189424,
+        189425,
+        189429,
+        189430,
+        189431,
+        189432
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 629,
+      "backbone_index_1based": 1260,
+      "anchor_atom_id": 189439,
+      "heavy_atom_ids": [
+        189436,
+        189439,
+        189440,
+        189444,
+        189445,
+        189446,
+        189447
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 630,
+      "backbone_index_1based": 1262,
+      "anchor_atom_id": 189454,
+      "heavy_atom_ids": [
+        189451,
+        189454,
+        189455,
+        189459,
+        189460,
+        189461,
+        189462
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 631,
+      "backbone_index_1based": 1264,
+      "anchor_atom_id": 189469,
+      "heavy_atom_ids": [
+        189466,
+        189469,
+        189470,
+        189474,
+        189475,
+        189476,
+        189477
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 632,
+      "backbone_index_1based": 1266,
+      "anchor_atom_id": 189484,
+      "heavy_atom_ids": [
+        189481,
+        189484,
+        189485,
+        189489,
+        189490,
+        189491,
+        189492
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 633,
+      "backbone_index_1based": 1268,
+      "anchor_atom_id": 189499,
+      "heavy_atom_ids": [
+        189496,
+        189499,
+        189500,
+        189504,
+        189505,
+        189506,
+        189507
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 634,
+      "backbone_index_1based": 1270,
+      "anchor_atom_id": 189514,
+      "heavy_atom_ids": [
+        189511,
+        189514,
+        189515,
+        189519,
+        189520,
+        189521,
+        189522
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 635,
+      "backbone_index_1based": 1272,
+      "anchor_atom_id": 189529,
+      "heavy_atom_ids": [
+        189526,
+        189529,
+        189530,
+        189534,
+        189535,
+        189536,
+        189537
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 636,
+      "backbone_index_1based": 1274,
+      "anchor_atom_id": 189544,
+      "heavy_atom_ids": [
+        189541,
+        189544,
+        189545,
+        189549,
+        189550,
+        189551,
+        189552
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 637,
+      "backbone_index_1based": 1276,
+      "anchor_atom_id": 189559,
+      "heavy_atom_ids": [
+        189556,
+        189559,
+        189560,
+        189564,
+        189565,
+        189566,
+        189567
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 638,
+      "backbone_index_1based": 1278,
+      "anchor_atom_id": 189574,
+      "heavy_atom_ids": [
+        189571,
+        189574,
+        189575,
+        189579,
+        189580,
+        189581,
+        189582
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 639,
+      "backbone_index_1based": 1280,
+      "anchor_atom_id": 189589,
+      "heavy_atom_ids": [
+        189586,
+        189589,
+        189590,
+        189594,
+        189595,
+        189596,
+        189597
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 640,
+      "backbone_index_1based": 1282,
+      "anchor_atom_id": 189604,
+      "heavy_atom_ids": [
+        189601,
+        189604,
+        189605,
+        189609,
+        189610,
+        189611,
+        189612
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 641,
+      "backbone_index_1based": 1284,
+      "anchor_atom_id": 189619,
+      "heavy_atom_ids": [
+        189616,
+        189619,
+        189620,
+        189624,
+        189625,
+        189626,
+        189627
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 642,
+      "backbone_index_1based": 1286,
+      "anchor_atom_id": 189634,
+      "heavy_atom_ids": [
+        189631,
+        189634,
+        189635,
+        189639,
+        189640,
+        189641,
+        189642
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 643,
+      "backbone_index_1based": 1288,
+      "anchor_atom_id": 189649,
+      "heavy_atom_ids": [
+        189646,
+        189649,
+        189650,
+        189654,
+        189655,
+        189656,
+        189657
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 644,
+      "backbone_index_1based": 1290,
+      "anchor_atom_id": 189664,
+      "heavy_atom_ids": [
+        189661,
+        189664,
+        189665,
+        189669,
+        189670,
+        189671,
+        189672
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 645,
+      "backbone_index_1based": 1292,
+      "anchor_atom_id": 189679,
+      "heavy_atom_ids": [
+        189676,
+        189679,
+        189680,
+        189684,
+        189685,
+        189686,
+        189687
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 646,
+      "backbone_index_1based": 1294,
+      "anchor_atom_id": 189694,
+      "heavy_atom_ids": [
+        189691,
+        189694,
+        189695,
+        189699,
+        189700,
+        189701,
+        189702
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 647,
+      "backbone_index_1based": 1296,
+      "anchor_atom_id": 189709,
+      "heavy_atom_ids": [
+        189706,
+        189709,
+        189710,
+        189714,
+        189715,
+        189716,
+        189717
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 648,
+      "backbone_index_1based": 1298,
+      "anchor_atom_id": 189724,
+      "heavy_atom_ids": [
+        189721,
+        189724,
+        189725,
+        189729,
+        189730,
+        189731,
+        189732
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 649,
+      "backbone_index_1based": 1300,
+      "anchor_atom_id": 189739,
+      "heavy_atom_ids": [
+        189736,
+        189739,
+        189740,
+        189744,
+        189745,
+        189746,
+        189747
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 650,
+      "backbone_index_1based": 1302,
+      "anchor_atom_id": 189754,
+      "heavy_atom_ids": [
+        189751,
+        189754,
+        189755,
+        189759,
+        189760,
+        189761,
+        189762
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 651,
+      "backbone_index_1based": 1304,
+      "anchor_atom_id": 189769,
+      "heavy_atom_ids": [
+        189766,
+        189769,
+        189770,
+        189774,
+        189775,
+        189776,
+        189777
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 652,
+      "backbone_index_1based": 1306,
+      "anchor_atom_id": 189784,
+      "heavy_atom_ids": [
+        189781,
+        189784,
+        189785,
+        189789,
+        189790,
+        189791,
+        189792
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 653,
+      "backbone_index_1based": 1308,
+      "anchor_atom_id": 189799,
+      "heavy_atom_ids": [
+        189796,
+        189799,
+        189800,
+        189804,
+        189805,
+        189806,
+        189807
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 654,
+      "backbone_index_1based": 1310,
+      "anchor_atom_id": 189814,
+      "heavy_atom_ids": [
+        189811,
+        189814,
+        189815,
+        189819,
+        189820,
+        189821,
+        189822
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 655,
+      "backbone_index_1based": 1312,
+      "anchor_atom_id": 189829,
+      "heavy_atom_ids": [
+        189826,
+        189829,
+        189830,
+        189834,
+        189835,
+        189836,
+        189837
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 656,
+      "backbone_index_1based": 1314,
+      "anchor_atom_id": 189844,
+      "heavy_atom_ids": [
+        189841,
+        189844,
+        189845,
+        189849,
+        189850,
+        189851,
+        189852
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 657,
+      "backbone_index_1based": 1316,
+      "anchor_atom_id": 189859,
+      "heavy_atom_ids": [
+        189856,
+        189859,
+        189860,
+        189864,
+        189865,
+        189866,
+        189867
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 658,
+      "backbone_index_1based": 1318,
+      "anchor_atom_id": 189874,
+      "heavy_atom_ids": [
+        189871,
+        189874,
+        189875,
+        189879,
+        189880,
+        189881,
+        189882
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 659,
+      "backbone_index_1based": 1320,
+      "anchor_atom_id": 189889,
+      "heavy_atom_ids": [
+        189886,
+        189889,
+        189890,
+        189894,
+        189895,
+        189896,
+        189897
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 660,
+      "backbone_index_1based": 1322,
+      "anchor_atom_id": 189904,
+      "heavy_atom_ids": [
+        189901,
+        189904,
+        189905,
+        189909,
+        189910,
+        189911,
+        189912
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 661,
+      "backbone_index_1based": 1324,
+      "anchor_atom_id": 189919,
+      "heavy_atom_ids": [
+        189916,
+        189919,
+        189920,
+        189924,
+        189925,
+        189926,
+        189927
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 662,
+      "backbone_index_1based": 1326,
+      "anchor_atom_id": 189934,
+      "heavy_atom_ids": [
+        189931,
+        189934,
+        189935,
+        189939,
+        189940,
+        189941,
+        189942
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 663,
+      "backbone_index_1based": 1328,
+      "anchor_atom_id": 189949,
+      "heavy_atom_ids": [
+        189946,
+        189949,
+        189950,
+        189954,
+        189955,
+        189956,
+        189957
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 664,
+      "backbone_index_1based": 1330,
+      "anchor_atom_id": 189964,
+      "heavy_atom_ids": [
+        189961,
+        189964,
+        189965,
+        189969,
+        189970,
+        189971,
+        189972
+      ]
+    },
+    {
+      "molecule_id": 13,
+      "source_site_index0": 665,
+      "backbone_index_1based": 1332,
+      "anchor_atom_id": 189979,
+      "heavy_atom_ids": [
+        189976,
+        189979,
+        189980,
+        189984,
+        189985,
+        189986,
+        189987
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 699,
+      "backbone_index_1based": 1400,
+      "anchor_atom_id": 400489,
+      "heavy_atom_ids": [
+        400486,
+        400489,
+        400490,
+        400494,
+        400495,
+        400496,
+        400497
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 700,
+      "backbone_index_1based": 1402,
+      "anchor_atom_id": 400504,
+      "heavy_atom_ids": [
+        400501,
+        400504,
+        400505,
+        400509,
+        400510,
+        400511,
+        400512
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 701,
+      "backbone_index_1based": 1404,
+      "anchor_atom_id": 400519,
+      "heavy_atom_ids": [
+        400516,
+        400519,
+        400520,
+        400524,
+        400525,
+        400526,
+        400527
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 702,
+      "backbone_index_1based": 1406,
+      "anchor_atom_id": 400534,
+      "heavy_atom_ids": [
+        400531,
+        400534,
+        400535,
+        400539,
+        400540,
+        400541,
+        400542
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 703,
+      "backbone_index_1based": 1408,
+      "anchor_atom_id": 400549,
+      "heavy_atom_ids": [
+        400546,
+        400549,
+        400550,
+        400554,
+        400555,
+        400556,
+        400557
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 704,
+      "backbone_index_1based": 1410,
+      "anchor_atom_id": 400564,
+      "heavy_atom_ids": [
+        400561,
+        400564,
+        400565,
+        400569,
+        400570,
+        400571,
+        400572
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 705,
+      "backbone_index_1based": 1412,
+      "anchor_atom_id": 400579,
+      "heavy_atom_ids": [
+        400576,
+        400579,
+        400580,
+        400584,
+        400585,
+        400586,
+        400587
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 706,
+      "backbone_index_1based": 1414,
+      "anchor_atom_id": 400594,
+      "heavy_atom_ids": [
+        400591,
+        400594,
+        400595,
+        400599,
+        400600,
+        400601,
+        400602
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 707,
+      "backbone_index_1based": 1416,
+      "anchor_atom_id": 400609,
+      "heavy_atom_ids": [
+        400606,
+        400609,
+        400610,
+        400614,
+        400615,
+        400616,
+        400617
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 708,
+      "backbone_index_1based": 1418,
+      "anchor_atom_id": 400624,
+      "heavy_atom_ids": [
+        400621,
+        400624,
+        400625,
+        400629,
+        400630,
+        400631,
+        400632
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 709,
+      "backbone_index_1based": 1420,
+      "anchor_atom_id": 400639,
+      "heavy_atom_ids": [
+        400636,
+        400639,
+        400640,
+        400644,
+        400645,
+        400646,
+        400647
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 710,
+      "backbone_index_1based": 1422,
+      "anchor_atom_id": 400654,
+      "heavy_atom_ids": [
+        400651,
+        400654,
+        400655,
+        400659,
+        400660,
+        400661,
+        400662
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 711,
+      "backbone_index_1based": 1424,
+      "anchor_atom_id": 400669,
+      "heavy_atom_ids": [
+        400666,
+        400669,
+        400670,
+        400674,
+        400675,
+        400676,
+        400677
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 712,
+      "backbone_index_1based": 1426,
+      "anchor_atom_id": 400684,
+      "heavy_atom_ids": [
+        400681,
+        400684,
+        400685,
+        400689,
+        400690,
+        400691,
+        400692
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 713,
+      "backbone_index_1based": 1428,
+      "anchor_atom_id": 400699,
+      "heavy_atom_ids": [
+        400696,
+        400699,
+        400700,
+        400704,
+        400705,
+        400706,
+        400707
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 714,
+      "backbone_index_1based": 1430,
+      "anchor_atom_id": 400714,
+      "heavy_atom_ids": [
+        400711,
+        400714,
+        400715,
+        400719,
+        400720,
+        400721,
+        400722
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 715,
+      "backbone_index_1based": 1432,
+      "anchor_atom_id": 400729,
+      "heavy_atom_ids": [
+        400726,
+        400729,
+        400730,
+        400734,
+        400735,
+        400736,
+        400737
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 716,
+      "backbone_index_1based": 1434,
+      "anchor_atom_id": 400744,
+      "heavy_atom_ids": [
+        400741,
+        400744,
+        400745,
+        400749,
+        400750,
+        400751,
+        400752
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 717,
+      "backbone_index_1based": 1436,
+      "anchor_atom_id": 400759,
+      "heavy_atom_ids": [
+        400756,
+        400759,
+        400760,
+        400764,
+        400765,
+        400766,
+        400767
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 718,
+      "backbone_index_1based": 1438,
+      "anchor_atom_id": 400774,
+      "heavy_atom_ids": [
+        400771,
+        400774,
+        400775,
+        400779,
+        400780,
+        400781,
+        400782
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 719,
+      "backbone_index_1based": 1440,
+      "anchor_atom_id": 400789,
+      "heavy_atom_ids": [
+        400786,
+        400789,
+        400790,
+        400794,
+        400795,
+        400796,
+        400797
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 720,
+      "backbone_index_1based": 1442,
+      "anchor_atom_id": 400804,
+      "heavy_atom_ids": [
+        400801,
+        400804,
+        400805,
+        400809,
+        400810,
+        400811,
+        400812
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 721,
+      "backbone_index_1based": 1444,
+      "anchor_atom_id": 400819,
+      "heavy_atom_ids": [
+        400816,
+        400819,
+        400820,
+        400824,
+        400825,
+        400826,
+        400827
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 722,
+      "backbone_index_1based": 1446,
+      "anchor_atom_id": 400834,
+      "heavy_atom_ids": [
+        400831,
+        400834,
+        400835,
+        400839,
+        400840,
+        400841,
+        400842
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 723,
+      "backbone_index_1based": 1448,
+      "anchor_atom_id": 400849,
+      "heavy_atom_ids": [
+        400846,
+        400849,
+        400850,
+        400854,
+        400855,
+        400856,
+        400857
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 724,
+      "backbone_index_1based": 1450,
+      "anchor_atom_id": 400864,
+      "heavy_atom_ids": [
+        400861,
+        400864,
+        400865,
+        400869,
+        400870,
+        400871,
+        400872
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 725,
+      "backbone_index_1based": 1452,
+      "anchor_atom_id": 400879,
+      "heavy_atom_ids": [
+        400876,
+        400879,
+        400880,
+        400884,
+        400885,
+        400886,
+        400887
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 726,
+      "backbone_index_1based": 1454,
+      "anchor_atom_id": 400894,
+      "heavy_atom_ids": [
+        400891,
+        400894,
+        400895,
+        400899,
+        400900,
+        400901,
+        400902
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 727,
+      "backbone_index_1based": 1456,
+      "anchor_atom_id": 400909,
+      "heavy_atom_ids": [
+        400906,
+        400909,
+        400910,
+        400914,
+        400915,
+        400916,
+        400917
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 728,
+      "backbone_index_1based": 1458,
+      "anchor_atom_id": 400924,
+      "heavy_atom_ids": [
+        400921,
+        400924,
+        400925,
+        400929,
+        400930,
+        400931,
+        400932
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 729,
+      "backbone_index_1based": 1460,
+      "anchor_atom_id": 400939,
+      "heavy_atom_ids": [
+        400936,
+        400939,
+        400940,
+        400944,
+        400945,
+        400946,
+        400947
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 730,
+      "backbone_index_1based": 1462,
+      "anchor_atom_id": 400954,
+      "heavy_atom_ids": [
+        400951,
+        400954,
+        400955,
+        400959,
+        400960,
+        400961,
+        400962
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 731,
+      "backbone_index_1based": 1464,
+      "anchor_atom_id": 400969,
+      "heavy_atom_ids": [
+        400966,
+        400969,
+        400970,
+        400974,
+        400975,
+        400976,
+        400977
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 732,
+      "backbone_index_1based": 1466,
+      "anchor_atom_id": 400984,
+      "heavy_atom_ids": [
+        400981,
+        400984,
+        400985,
+        400989,
+        400990,
+        400991,
+        400992
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 733,
+      "backbone_index_1based": 1468,
+      "anchor_atom_id": 400999,
+      "heavy_atom_ids": [
+        400996,
+        400999,
+        401000,
+        401004,
+        401005,
+        401006,
+        401007
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 734,
+      "backbone_index_1based": 1470,
+      "anchor_atom_id": 401014,
+      "heavy_atom_ids": [
+        401011,
+        401014,
+        401015,
+        401019,
+        401020,
+        401021,
+        401022
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 735,
+      "backbone_index_1based": 1472,
+      "anchor_atom_id": 401029,
+      "heavy_atom_ids": [
+        401026,
+        401029,
+        401030,
+        401034,
+        401035,
+        401036,
+        401037
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 736,
+      "backbone_index_1based": 1474,
+      "anchor_atom_id": 401044,
+      "heavy_atom_ids": [
+        401041,
+        401044,
+        401045,
+        401049,
+        401050,
+        401051,
+        401052
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 737,
+      "backbone_index_1based": 1476,
+      "anchor_atom_id": 401059,
+      "heavy_atom_ids": [
+        401056,
+        401059,
+        401060,
+        401064,
+        401065,
+        401066,
+        401067
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 738,
+      "backbone_index_1based": 1478,
+      "anchor_atom_id": 401074,
+      "heavy_atom_ids": [
+        401071,
+        401074,
+        401075,
+        401079,
+        401080,
+        401081,
+        401082
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 739,
+      "backbone_index_1based": 1480,
+      "anchor_atom_id": 401089,
+      "heavy_atom_ids": [
+        401086,
+        401089,
+        401090,
+        401094,
+        401095,
+        401096,
+        401097
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 740,
+      "backbone_index_1based": 1482,
+      "anchor_atom_id": 401104,
+      "heavy_atom_ids": [
+        401101,
+        401104,
+        401105,
+        401109,
+        401110,
+        401111,
+        401112
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 741,
+      "backbone_index_1based": 1484,
+      "anchor_atom_id": 401119,
+      "heavy_atom_ids": [
+        401116,
+        401119,
+        401120,
+        401124,
+        401125,
+        401126,
+        401127
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 742,
+      "backbone_index_1based": 1486,
+      "anchor_atom_id": 401134,
+      "heavy_atom_ids": [
+        401131,
+        401134,
+        401135,
+        401139,
+        401140,
+        401141,
+        401142
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 743,
+      "backbone_index_1based": 1488,
+      "anchor_atom_id": 401149,
+      "heavy_atom_ids": [
+        401146,
+        401149,
+        401150,
+        401154,
+        401155,
+        401156,
+        401157
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 744,
+      "backbone_index_1based": 1490,
+      "anchor_atom_id": 401164,
+      "heavy_atom_ids": [
+        401161,
+        401164,
+        401165,
+        401169,
+        401170,
+        401171,
+        401172
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 745,
+      "backbone_index_1based": 1492,
+      "anchor_atom_id": 401179,
+      "heavy_atom_ids": [
+        401176,
+        401179,
+        401180,
+        401184,
+        401185,
+        401186,
+        401187
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 746,
+      "backbone_index_1based": 1494,
+      "anchor_atom_id": 401194,
+      "heavy_atom_ids": [
+        401191,
+        401194,
+        401195,
+        401199,
+        401200,
+        401201,
+        401202
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 747,
+      "backbone_index_1based": 1496,
+      "anchor_atom_id": 401209,
+      "heavy_atom_ids": [
+        401206,
+        401209,
+        401210,
+        401214,
+        401215,
+        401216,
+        401217
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 748,
+      "backbone_index_1based": 1498,
+      "anchor_atom_id": 401224,
+      "heavy_atom_ids": [
+        401221,
+        401224,
+        401225,
+        401229,
+        401230,
+        401231,
+        401232
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 749,
+      "backbone_index_1based": 1500,
+      "anchor_atom_id": 401239,
+      "heavy_atom_ids": [
+        401236,
+        401239,
+        401240,
+        401244,
+        401245,
+        401246,
+        401247
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 0,
+      "backbone_index_1based": 2,
+      "anchor_atom_id": 390004,
+      "heavy_atom_ids": [
+        390001,
+        390004,
+        390005,
+        390009,
+        390010,
+        390011,
+        390012
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 1,
+      "backbone_index_1based": 4,
+      "anchor_atom_id": 390019,
+      "heavy_atom_ids": [
+        390016,
+        390019,
+        390020,
+        390024,
+        390025,
+        390026,
+        390027
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 2,
+      "backbone_index_1based": 6,
+      "anchor_atom_id": 390034,
+      "heavy_atom_ids": [
+        390031,
+        390034,
+        390035,
+        390039,
+        390040,
+        390041,
+        390042
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 3,
+      "backbone_index_1based": 8,
+      "anchor_atom_id": 390049,
+      "heavy_atom_ids": [
+        390046,
+        390049,
+        390050,
+        390054,
+        390055,
+        390056,
+        390057
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 4,
+      "backbone_index_1based": 10,
+      "anchor_atom_id": 390064,
+      "heavy_atom_ids": [
+        390061,
+        390064,
+        390065,
+        390069,
+        390070,
+        390071,
+        390072
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 5,
+      "backbone_index_1based": 12,
+      "anchor_atom_id": 390079,
+      "heavy_atom_ids": [
+        390076,
+        390079,
+        390080,
+        390084,
+        390085,
+        390086,
+        390087
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 6,
+      "backbone_index_1based": 14,
+      "anchor_atom_id": 390094,
+      "heavy_atom_ids": [
+        390091,
+        390094,
+        390095,
+        390099,
+        390100,
+        390101,
+        390102
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 7,
+      "backbone_index_1based": 16,
+      "anchor_atom_id": 390109,
+      "heavy_atom_ids": [
+        390106,
+        390109,
+        390110,
+        390114,
+        390115,
+        390116,
+        390117
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 8,
+      "backbone_index_1based": 18,
+      "anchor_atom_id": 390124,
+      "heavy_atom_ids": [
+        390121,
+        390124,
+        390125,
+        390129,
+        390130,
+        390131,
+        390132
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 9,
+      "backbone_index_1based": 20,
+      "anchor_atom_id": 390139,
+      "heavy_atom_ids": [
+        390136,
+        390139,
+        390140,
+        390144,
+        390145,
+        390146,
+        390147
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 10,
+      "backbone_index_1based": 22,
+      "anchor_atom_id": 390154,
+      "heavy_atom_ids": [
+        390151,
+        390154,
+        390155,
+        390159,
+        390160,
+        390161,
+        390162
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 11,
+      "backbone_index_1based": 24,
+      "anchor_atom_id": 390169,
+      "heavy_atom_ids": [
+        390166,
+        390169,
+        390170,
+        390174,
+        390175,
+        390176,
+        390177
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 12,
+      "backbone_index_1based": 26,
+      "anchor_atom_id": 390184,
+      "heavy_atom_ids": [
+        390181,
+        390184,
+        390185,
+        390189,
+        390190,
+        390191,
+        390192
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 13,
+      "backbone_index_1based": 28,
+      "anchor_atom_id": 390199,
+      "heavy_atom_ids": [
+        390196,
+        390199,
+        390200,
+        390204,
+        390205,
+        390206,
+        390207
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 14,
+      "backbone_index_1based": 30,
+      "anchor_atom_id": 390214,
+      "heavy_atom_ids": [
+        390211,
+        390214,
+        390215,
+        390219,
+        390220,
+        390221,
+        390222
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 15,
+      "backbone_index_1based": 32,
+      "anchor_atom_id": 390229,
+      "heavy_atom_ids": [
+        390226,
+        390229,
+        390230,
+        390234,
+        390235,
+        390236,
+        390237
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 16,
+      "backbone_index_1based": 34,
+      "anchor_atom_id": 390244,
+      "heavy_atom_ids": [
+        390241,
+        390244,
+        390245,
+        390249,
+        390250,
+        390251,
+        390252
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 17,
+      "backbone_index_1based": 36,
+      "anchor_atom_id": 390259,
+      "heavy_atom_ids": [
+        390256,
+        390259,
+        390260,
+        390264,
+        390265,
+        390266,
+        390267
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 18,
+      "backbone_index_1based": 38,
+      "anchor_atom_id": 390274,
+      "heavy_atom_ids": [
+        390271,
+        390274,
+        390275,
+        390279,
+        390280,
+        390281,
+        390282
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 19,
+      "backbone_index_1based": 40,
+      "anchor_atom_id": 390289,
+      "heavy_atom_ids": [
+        390286,
+        390289,
+        390290,
+        390294,
+        390295,
+        390296,
+        390297
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 20,
+      "backbone_index_1based": 42,
+      "anchor_atom_id": 390304,
+      "heavy_atom_ids": [
+        390301,
+        390304,
+        390305,
+        390309,
+        390310,
+        390311,
+        390312
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 21,
+      "backbone_index_1based": 44,
+      "anchor_atom_id": 390319,
+      "heavy_atom_ids": [
+        390316,
+        390319,
+        390320,
+        390324,
+        390325,
+        390326,
+        390327
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 22,
+      "backbone_index_1based": 46,
+      "anchor_atom_id": 390334,
+      "heavy_atom_ids": [
+        390331,
+        390334,
+        390335,
+        390339,
+        390340,
+        390341,
+        390342
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 23,
+      "backbone_index_1based": 48,
+      "anchor_atom_id": 390349,
+      "heavy_atom_ids": [
+        390346,
+        390349,
+        390350,
+        390354,
+        390355,
+        390356,
+        390357
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 24,
+      "backbone_index_1based": 50,
+      "anchor_atom_id": 390364,
+      "heavy_atom_ids": [
+        390361,
+        390364,
+        390365,
+        390369,
+        390370,
+        390371,
+        390372
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 25,
+      "backbone_index_1based": 52,
+      "anchor_atom_id": 390379,
+      "heavy_atom_ids": [
+        390376,
+        390379,
+        390380,
+        390384,
+        390385,
+        390386,
+        390387
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 26,
+      "backbone_index_1based": 54,
+      "anchor_atom_id": 390394,
+      "heavy_atom_ids": [
+        390391,
+        390394,
+        390395,
+        390399,
+        390400,
+        390401,
+        390402
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 27,
+      "backbone_index_1based": 56,
+      "anchor_atom_id": 390409,
+      "heavy_atom_ids": [
+        390406,
+        390409,
+        390410,
+        390414,
+        390415,
+        390416,
+        390417
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 28,
+      "backbone_index_1based": 58,
+      "anchor_atom_id": 390424,
+      "heavy_atom_ids": [
+        390421,
+        390424,
+        390425,
+        390429,
+        390430,
+        390431,
+        390432
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 29,
+      "backbone_index_1based": 60,
+      "anchor_atom_id": 390439,
+      "heavy_atom_ids": [
+        390436,
+        390439,
+        390440,
+        390444,
+        390445,
+        390446,
+        390447
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 30,
+      "backbone_index_1based": 62,
+      "anchor_atom_id": 390454,
+      "heavy_atom_ids": [
+        390451,
+        390454,
+        390455,
+        390459,
+        390460,
+        390461,
+        390462
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 31,
+      "backbone_index_1based": 64,
+      "anchor_atom_id": 390469,
+      "heavy_atom_ids": [
+        390466,
+        390469,
+        390470,
+        390474,
+        390475,
+        390476,
+        390477
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 32,
+      "backbone_index_1based": 66,
+      "anchor_atom_id": 390484,
+      "heavy_atom_ids": [
+        390481,
+        390484,
+        390485,
+        390489,
+        390490,
+        390491,
+        390492
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 33,
+      "backbone_index_1based": 68,
+      "anchor_atom_id": 390499,
+      "heavy_atom_ids": [
+        390496,
+        390499,
+        390500,
+        390504,
+        390505,
+        390506,
+        390507
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 34,
+      "backbone_index_1based": 70,
+      "anchor_atom_id": 390514,
+      "heavy_atom_ids": [
+        390511,
+        390514,
+        390515,
+        390519,
+        390520,
+        390521,
+        390522
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 35,
+      "backbone_index_1based": 72,
+      "anchor_atom_id": 390529,
+      "heavy_atom_ids": [
+        390526,
+        390529,
+        390530,
+        390534,
+        390535,
+        390536,
+        390537
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 36,
+      "backbone_index_1based": 74,
+      "anchor_atom_id": 390544,
+      "heavy_atom_ids": [
+        390541,
+        390544,
+        390545,
+        390549,
+        390550,
+        390551,
+        390552
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 37,
+      "backbone_index_1based": 76,
+      "anchor_atom_id": 390559,
+      "heavy_atom_ids": [
+        390556,
+        390559,
+        390560,
+        390564,
+        390565,
+        390566,
+        390567
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 38,
+      "backbone_index_1based": 78,
+      "anchor_atom_id": 390574,
+      "heavy_atom_ids": [
+        390571,
+        390574,
+        390575,
+        390579,
+        390580,
+        390581,
+        390582
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 39,
+      "backbone_index_1based": 80,
+      "anchor_atom_id": 390589,
+      "heavy_atom_ids": [
+        390586,
+        390589,
+        390590,
+        390594,
+        390595,
+        390596,
+        390597
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 40,
+      "backbone_index_1based": 82,
+      "anchor_atom_id": 390604,
+      "heavy_atom_ids": [
+        390601,
+        390604,
+        390605,
+        390609,
+        390610,
+        390611,
+        390612
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 41,
+      "backbone_index_1based": 84,
+      "anchor_atom_id": 390619,
+      "heavy_atom_ids": [
+        390616,
+        390619,
+        390620,
+        390624,
+        390625,
+        390626,
+        390627
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 42,
+      "backbone_index_1based": 86,
+      "anchor_atom_id": 390634,
+      "heavy_atom_ids": [
+        390631,
+        390634,
+        390635,
+        390639,
+        390640,
+        390641,
+        390642
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 43,
+      "backbone_index_1based": 88,
+      "anchor_atom_id": 390649,
+      "heavy_atom_ids": [
+        390646,
+        390649,
+        390650,
+        390654,
+        390655,
+        390656,
+        390657
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 44,
+      "backbone_index_1based": 90,
+      "anchor_atom_id": 390664,
+      "heavy_atom_ids": [
+        390661,
+        390664,
+        390665,
+        390669,
+        390670,
+        390671,
+        390672
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 45,
+      "backbone_index_1based": 92,
+      "anchor_atom_id": 390679,
+      "heavy_atom_ids": [
+        390676,
+        390679,
+        390680,
+        390684,
+        390685,
+        390686,
+        390687
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 46,
+      "backbone_index_1based": 94,
+      "anchor_atom_id": 390694,
+      "heavy_atom_ids": [
+        390691,
+        390694,
+        390695,
+        390699,
+        390700,
+        390701,
+        390702
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 47,
+      "backbone_index_1based": 96,
+      "anchor_atom_id": 390709,
+      "heavy_atom_ids": [
+        390706,
+        390709,
+        390710,
+        390714,
+        390715,
+        390716,
+        390717
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 48,
+      "backbone_index_1based": 98,
+      "anchor_atom_id": 390724,
+      "heavy_atom_ids": [
+        390721,
+        390724,
+        390725,
+        390729,
+        390730,
+        390731,
+        390732
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 49,
+      "backbone_index_1based": 100,
+      "anchor_atom_id": 390739,
+      "heavy_atom_ids": [
+        390736,
+        390739,
+        390740,
+        390744,
+        390745,
+        390746,
+        390747
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 350,
+      "backbone_index_1based": 702,
+      "anchor_atom_id": 395254,
+      "heavy_atom_ids": [
+        395251,
+        395254,
+        395255,
+        395259,
+        395260,
+        395261,
+        395262
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 351,
+      "backbone_index_1based": 704,
+      "anchor_atom_id": 395269,
+      "heavy_atom_ids": [
+        395266,
+        395269,
+        395270,
+        395274,
+        395275,
+        395276,
+        395277
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 352,
+      "backbone_index_1based": 706,
+      "anchor_atom_id": 395284,
+      "heavy_atom_ids": [
+        395281,
+        395284,
+        395285,
+        395289,
+        395290,
+        395291,
+        395292
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 353,
+      "backbone_index_1based": 708,
+      "anchor_atom_id": 395299,
+      "heavy_atom_ids": [
+        395296,
+        395299,
+        395300,
+        395304,
+        395305,
+        395306,
+        395307
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 354,
+      "backbone_index_1based": 710,
+      "anchor_atom_id": 395314,
+      "heavy_atom_ids": [
+        395311,
+        395314,
+        395315,
+        395319,
+        395320,
+        395321,
+        395322
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 355,
+      "backbone_index_1based": 712,
+      "anchor_atom_id": 395329,
+      "heavy_atom_ids": [
+        395326,
+        395329,
+        395330,
+        395334,
+        395335,
+        395336,
+        395337
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 356,
+      "backbone_index_1based": 714,
+      "anchor_atom_id": 395344,
+      "heavy_atom_ids": [
+        395341,
+        395344,
+        395345,
+        395349,
+        395350,
+        395351,
+        395352
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 357,
+      "backbone_index_1based": 716,
+      "anchor_atom_id": 395359,
+      "heavy_atom_ids": [
+        395356,
+        395359,
+        395360,
+        395364,
+        395365,
+        395366,
+        395367
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 358,
+      "backbone_index_1based": 718,
+      "anchor_atom_id": 395374,
+      "heavy_atom_ids": [
+        395371,
+        395374,
+        395375,
+        395379,
+        395380,
+        395381,
+        395382
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 359,
+      "backbone_index_1based": 720,
+      "anchor_atom_id": 395389,
+      "heavy_atom_ids": [
+        395386,
+        395389,
+        395390,
+        395394,
+        395395,
+        395396,
+        395397
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 360,
+      "backbone_index_1based": 722,
+      "anchor_atom_id": 395404,
+      "heavy_atom_ids": [
+        395401,
+        395404,
+        395405,
+        395409,
+        395410,
+        395411,
+        395412
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 361,
+      "backbone_index_1based": 724,
+      "anchor_atom_id": 395419,
+      "heavy_atom_ids": [
+        395416,
+        395419,
+        395420,
+        395424,
+        395425,
+        395426,
+        395427
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 362,
+      "backbone_index_1based": 726,
+      "anchor_atom_id": 395434,
+      "heavy_atom_ids": [
+        395431,
+        395434,
+        395435,
+        395439,
+        395440,
+        395441,
+        395442
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 363,
+      "backbone_index_1based": 728,
+      "anchor_atom_id": 395449,
+      "heavy_atom_ids": [
+        395446,
+        395449,
+        395450,
+        395454,
+        395455,
+        395456,
+        395457
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 364,
+      "backbone_index_1based": 730,
+      "anchor_atom_id": 395464,
+      "heavy_atom_ids": [
+        395461,
+        395464,
+        395465,
+        395469,
+        395470,
+        395471,
+        395472
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 365,
+      "backbone_index_1based": 732,
+      "anchor_atom_id": 395479,
+      "heavy_atom_ids": [
+        395476,
+        395479,
+        395480,
+        395484,
+        395485,
+        395486,
+        395487
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 366,
+      "backbone_index_1based": 734,
+      "anchor_atom_id": 395494,
+      "heavy_atom_ids": [
+        395491,
+        395494,
+        395495,
+        395499,
+        395500,
+        395501,
+        395502
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 367,
+      "backbone_index_1based": 736,
+      "anchor_atom_id": 395509,
+      "heavy_atom_ids": [
+        395506,
+        395509,
+        395510,
+        395514,
+        395515,
+        395516,
+        395517
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 368,
+      "backbone_index_1based": 738,
+      "anchor_atom_id": 395524,
+      "heavy_atom_ids": [
+        395521,
+        395524,
+        395525,
+        395529,
+        395530,
+        395531,
+        395532
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 369,
+      "backbone_index_1based": 740,
+      "anchor_atom_id": 395539,
+      "heavy_atom_ids": [
+        395536,
+        395539,
+        395540,
+        395544,
+        395545,
+        395546,
+        395547
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 370,
+      "backbone_index_1based": 742,
+      "anchor_atom_id": 395554,
+      "heavy_atom_ids": [
+        395551,
+        395554,
+        395555,
+        395559,
+        395560,
+        395561,
+        395562
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 371,
+      "backbone_index_1based": 744,
+      "anchor_atom_id": 395569,
+      "heavy_atom_ids": [
+        395566,
+        395569,
+        395570,
+        395574,
+        395575,
+        395576,
+        395577
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 372,
+      "backbone_index_1based": 746,
+      "anchor_atom_id": 395584,
+      "heavy_atom_ids": [
+        395581,
+        395584,
+        395585,
+        395589,
+        395590,
+        395591,
+        395592
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 373,
+      "backbone_index_1based": 748,
+      "anchor_atom_id": 395599,
+      "heavy_atom_ids": [
+        395596,
+        395599,
+        395600,
+        395604,
+        395605,
+        395606,
+        395607
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 374,
+      "backbone_index_1based": 750,
+      "anchor_atom_id": 395614,
+      "heavy_atom_ids": [
+        395611,
+        395614,
+        395615,
+        395619,
+        395620,
+        395621,
+        395622
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 375,
+      "backbone_index_1based": 752,
+      "anchor_atom_id": 395629,
+      "heavy_atom_ids": [
+        395626,
+        395629,
+        395630,
+        395634,
+        395635,
+        395636,
+        395637
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 376,
+      "backbone_index_1based": 754,
+      "anchor_atom_id": 395644,
+      "heavy_atom_ids": [
+        395641,
+        395644,
+        395645,
+        395649,
+        395650,
+        395651,
+        395652
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 377,
+      "backbone_index_1based": 756,
+      "anchor_atom_id": 395659,
+      "heavy_atom_ids": [
+        395656,
+        395659,
+        395660,
+        395664,
+        395665,
+        395666,
+        395667
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 378,
+      "backbone_index_1based": 758,
+      "anchor_atom_id": 395674,
+      "heavy_atom_ids": [
+        395671,
+        395674,
+        395675,
+        395679,
+        395680,
+        395681,
+        395682
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 379,
+      "backbone_index_1based": 760,
+      "anchor_atom_id": 395689,
+      "heavy_atom_ids": [
+        395686,
+        395689,
+        395690,
+        395694,
+        395695,
+        395696,
+        395697
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 380,
+      "backbone_index_1based": 762,
+      "anchor_atom_id": 395704,
+      "heavy_atom_ids": [
+        395701,
+        395704,
+        395705,
+        395709,
+        395710,
+        395711,
+        395712
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 381,
+      "backbone_index_1based": 764,
+      "anchor_atom_id": 395719,
+      "heavy_atom_ids": [
+        395716,
+        395719,
+        395720,
+        395724,
+        395725,
+        395726,
+        395727
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 382,
+      "backbone_index_1based": 766,
+      "anchor_atom_id": 395734,
+      "heavy_atom_ids": [
+        395731,
+        395734,
+        395735,
+        395739,
+        395740,
+        395741,
+        395742
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 383,
+      "backbone_index_1based": 768,
+      "anchor_atom_id": 395749,
+      "heavy_atom_ids": [
+        395746,
+        395749,
+        395750,
+        395754,
+        395755,
+        395756,
+        395757
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 384,
+      "backbone_index_1based": 770,
+      "anchor_atom_id": 395764,
+      "heavy_atom_ids": [
+        395761,
+        395764,
+        395765,
+        395769,
+        395770,
+        395771,
+        395772
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 385,
+      "backbone_index_1based": 772,
+      "anchor_atom_id": 395779,
+      "heavy_atom_ids": [
+        395776,
+        395779,
+        395780,
+        395784,
+        395785,
+        395786,
+        395787
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 386,
+      "backbone_index_1based": 774,
+      "anchor_atom_id": 395794,
+      "heavy_atom_ids": [
+        395791,
+        395794,
+        395795,
+        395799,
+        395800,
+        395801,
+        395802
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 387,
+      "backbone_index_1based": 776,
+      "anchor_atom_id": 395809,
+      "heavy_atom_ids": [
+        395806,
+        395809,
+        395810,
+        395814,
+        395815,
+        395816,
+        395817
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 388,
+      "backbone_index_1based": 778,
+      "anchor_atom_id": 395824,
+      "heavy_atom_ids": [
+        395821,
+        395824,
+        395825,
+        395829,
+        395830,
+        395831,
+        395832
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 389,
+      "backbone_index_1based": 780,
+      "anchor_atom_id": 395839,
+      "heavy_atom_ids": [
+        395836,
+        395839,
+        395840,
+        395844,
+        395845,
+        395846,
+        395847
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 390,
+      "backbone_index_1based": 782,
+      "anchor_atom_id": 395854,
+      "heavy_atom_ids": [
+        395851,
+        395854,
+        395855,
+        395859,
+        395860,
+        395861,
+        395862
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 391,
+      "backbone_index_1based": 784,
+      "anchor_atom_id": 395869,
+      "heavy_atom_ids": [
+        395866,
+        395869,
+        395870,
+        395874,
+        395875,
+        395876,
+        395877
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 392,
+      "backbone_index_1based": 786,
+      "anchor_atom_id": 395884,
+      "heavy_atom_ids": [
+        395881,
+        395884,
+        395885,
+        395889,
+        395890,
+        395891,
+        395892
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 393,
+      "backbone_index_1based": 788,
+      "anchor_atom_id": 395899,
+      "heavy_atom_ids": [
+        395896,
+        395899,
+        395900,
+        395904,
+        395905,
+        395906,
+        395907
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 394,
+      "backbone_index_1based": 790,
+      "anchor_atom_id": 395914,
+      "heavy_atom_ids": [
+        395911,
+        395914,
+        395915,
+        395919,
+        395920,
+        395921,
+        395922
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 395,
+      "backbone_index_1based": 792,
+      "anchor_atom_id": 395929,
+      "heavy_atom_ids": [
+        395926,
+        395929,
+        395930,
+        395934,
+        395935,
+        395936,
+        395937
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 396,
+      "backbone_index_1based": 794,
+      "anchor_atom_id": 395944,
+      "heavy_atom_ids": [
+        395941,
+        395944,
+        395945,
+        395949,
+        395950,
+        395951,
+        395952
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 397,
+      "backbone_index_1based": 796,
+      "anchor_atom_id": 395959,
+      "heavy_atom_ids": [
+        395956,
+        395959,
+        395960,
+        395964,
+        395965,
+        395966,
+        395967
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 398,
+      "backbone_index_1based": 798,
+      "anchor_atom_id": 395974,
+      "heavy_atom_ids": [
+        395971,
+        395974,
+        395975,
+        395979,
+        395980,
+        395981,
+        395982
+      ]
+    },
+    {
+      "molecule_id": 27,
+      "source_site_index0": 399,
+      "backbone_index_1based": 800,
+      "anchor_atom_id": 395989,
+      "heavy_atom_ids": [
+        395986,
+        395989,
+        395990,
+        395994,
+        395995,
+        395996,
+        395997
+      ]
+    }
+  ],
+  "region_site_indices": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    [
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    [
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251
+    ],
+    [
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302
+    ],
+    [
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353
+    ],
+    [
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403
+    ],
+    [
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453
+    ]
+  ]
+}

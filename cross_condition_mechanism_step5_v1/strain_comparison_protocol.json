@@ -1,0 +1,9 @@
+{
+  "targets": [0.07, 0.09, 0.11, 0.14],
+  "baseline_target": 0.07,
+  "half_width": 0.005,
+  "minimum_endpoint_time_ps": 30,
+  "strain_definition": "Instantaneous box strain Lz(t)/Lz(first saved frame)-1 for each condition, without loading-offset subtraction.",
+  "protocol_amendment": "Mechanical snapshot-coverage audit before cross-condition local-result analysis found no post-30-ps frames at strain 0.03 in any condition, and none at 0.06 for 373K/165MPa. The original candidate grid in config.json is therefore superseded only for equal-strain sampling by this common supported grid. Extraction, regions, local metrics, stage windows and hypothesis directions are unchanged. No local response values were used to select these targets.",
+  "sparse_window_policy": "Preserve and report all actual counts, including single-frame 0.14 windows. Never invent coordinates or treat the multiple correlated frames as independent repeats. Dynamic values refer to preceding actual 10 ps intervals and report their strain increment."
+}

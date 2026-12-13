@@ -1,0 +1,89 @@
+# ============================================================
+# 06_equil_343K_1ns.in
+# Prepare PMMA at 343 K from the 353 K Tg-cooling restart.
+#
+# Thermal protocol:
+#   1. cool 353 -> 343 K over 250 ps (40 K/ns, matching the Tg scan)
+#   2. relax at 343 K / 1 atm for 1 ns
+#
+# Run from inside 343Ktensile:
+#   mpiexec -np 168 lmp -in 06_equil_343K_1ns.in
+#
+# Output in 343Ktensile:
+#   restart.equil_343K_1ns
+#   equil_343K_1ns.data
+# ============================================================
+
+# ---- Controls ----
+variable        restart_in    index ../353Ktensile/restart.tg_353K
+variable        ff_file       index ./ff_params.inc
+variable        start_temp    index 353.0
+variable        target_temp   index 343.0
+variable        target_press  index 1.0
+variable        cool_steps    index 250000        # 250 ps at 1 fs/step
+variable        equil_steps   index 1000000       # 1 ns at 1 fs/step
+variable        thermo_every  index 1000
+variable        job_tag       index equil_343K_1ns
+
+# ---- Initialization ----
+units           real
+atom_style      full
+dimension       3
+boundary        p p p
+
+read_restart    ${restart_in}
+reset_timestep  0
+
+# ---- Force field ----
+pair_style      lj/cut/coul/long 10.0
+pair_modify     mix geometric
+bond_style      harmonic
+angle_style     harmonic
+dihedral_style  opls
+improper_style  cvff
+kspace_style    pppm 1e-5
+special_bonds   lj/coul 0.0 0.0 0.5
+
+include         ${ff_file}
+
+# ---- Settings ----
+neighbor        4.0 bin
+neigh_modify    delay 0 every 1 check yes
+comm_modify     cutoff 14.0
+timestep        1.0
+
+thermo          ${thermo_every}
+thermo_style    custom step temp press pxx pyy pzz lx ly lz vol density pe ke etotal
+thermo_modify   flush yes
+
+print "=== 343 K preparation starts from ${restart_in} ==="
+print "=== Stage 1: cool ${start_temp} -> ${target_temp} K over ${cool_steps} steps ==="
+
+# Match the 40 K/ns cooling rate used in the Tg scan.
+fix             cool all npt temp ${start_temp} ${target_temp} 100.0 &
+                iso ${target_press} ${target_press} 1000.0
+
+run             ${cool_steps}
+
+unfix           cool
+
+# Reset the clock so the equilibration restart represents 1 ns at 343 K.
+reset_timestep  0
+
+print "=== Stage 2: 1 ns NPT relaxation at ${target_temp} K / ${target_press} atm ==="
+
+# Allow the three box lengths to relax independently before uniaxial creep.
+fix             eq all npt temp ${target_temp} ${target_temp} 100.0 &
+                aniso ${target_press} ${target_press} 1000.0
+
+run             ${equil_steps}
+
+unfix           eq
+
+write_restart   restart.${job_tag}
+write_data      ${job_tag}.data
+
+print "=== 343 K preparation complete ==="
+print "Restart: restart.${job_tag}"
+print "Data: ${job_tag}.data"
+

@@ -1,0 +1,135 @@
+# ============================================================
+# 03_calc_tg_20K_from_533K.in
+# Stepwise Tg scan for PMMA from the equilibrated 533 K state.
+#
+# Purpose:
+#   1. cool from 533 K downward in 20 K increments
+#   2. exclude 533 K itself from the Tg data points
+#   3. record density / specific volume for Tg fitting
+#   4. write restart + data files at every temperature point
+#
+# Default scan:
+#   533 -> 513 -> 493 -> ... -> 253 K
+#
+# Default timing:
+#   20 K per step over 500 ps  ->  40 K/ns cooling rate
+#   450 ps hold at each temperature
+#   50 ps sampling window
+#
+# Run from inside the lammps directory:
+#   mpiexec -np 112 lmp -in 03_calc_tg_20K_from_533K.in
+# ============================================================
+
+# ---- Scan controls ----
+variable        restart_in      index restart.equil_533K
+variable        ff_file         index ff_params.inc
+variable        target_press    index 1.0
+variable        cool_steps      index 500000
+variable        equil_steps     index 450000
+variable        sample_steps    index 50000
+
+# ---- Initialization ----
+units           real
+atom_style      full
+dimension       3
+boundary        p p p
+
+# ---- Read the equilibrated 533 K state ----
+read_restart    ${restart_in}
+reset_timestep  0
+
+# ---- Force field styles ----
+pair_style      lj/cut/coul/long 10.0
+pair_modify     mix geometric
+bond_style      harmonic
+angle_style     harmonic
+dihedral_style  opls
+improper_style  cvff
+kspace_style    pppm 1e-5
+special_bonds   lj/coul 0.0 0.0 0.5
+
+# ---- Force field parameters ----
+include         ${ff_file}
+
+# ---- Settings ----
+neighbor        4.0 bin
+neigh_modify    delay 0 every 1 check yes
+comm_modify     cutoff 20.0
+timestep        1.0
+
+thermo          1000
+thermo_style    custom step temp pe ke etotal press vol density lx ly lz
+
+# ---- Observables for Tg fitting ----
+variable        mytemp equal temp
+variable        myvol equal vol
+variable        mydens equal density
+variable        mysvol equal 1.0/density
+variable        myvpa equal vol/atoms
+variable        mype equal pe
+
+print "# Tg scan from 533 K in 20 K steps (excluding 533 K)" file tg_scan_533K_to_253K_20K.dat screen no
+print "# target_T(K) avg_T(K) density(g_cm3) specific_volume(cm3_g) vol(A3) vol_per_atom(A3) PE(kcal_mol)" &
+      append tg_scan_533K_to_253K_20K.dat screen no
+
+print "# Temperature-point files generated during Tg scan" file tg_point_files_533K_to_253K_20K.dat screen no
+print "# T(K) restart_file data_file" append tg_point_files_533K_to_253K_20K.dat screen no
+
+# Pair each current target with its previous hotter state.
+variable        hot_T index 533 513 493 473 453 433 413 393 373 353 333 313 293 273
+variable        cur_T index 513 493 473 453 433 413 393 373 353 333 313 293 273 253
+
+label           tg_step
+
+print "=== Tg step: ${hot_T} K -> ${cur_T} K ==="
+
+# Step 1: controlled cooling from the previous point
+fix             npt_cool all npt temp ${hot_T} ${cur_T} 100.0 &
+                iso ${target_press} ${target_press} 1000.0
+
+run             ${cool_steps}
+
+unfix           npt_cool
+
+# Step 2: hold at the current target temperature
+fix             npt_hold all npt temp ${cur_T} ${cur_T} 100.0 &
+                iso ${target_press} ${target_press} 1000.0
+
+run             ${equil_steps}
+
+# Step 3: sample averages over the last window
+fix             avg_temp all ave/time 1 ${sample_steps} ${sample_steps} v_mytemp
+fix             avg_vol  all ave/time 1 ${sample_steps} ${sample_steps} v_myvol
+fix             avg_dens all ave/time 1 ${sample_steps} ${sample_steps} v_mydens
+fix             avg_svol all ave/time 1 ${sample_steps} ${sample_steps} v_mysvol
+fix             avg_vpa  all ave/time 1 ${sample_steps} ${sample_steps} v_myvpa
+fix             avg_pe   all ave/time 1 ${sample_steps} ${sample_steps} v_mype
+
+run             ${sample_steps}
+
+print "${cur_T} $(f_avg_temp) $(f_avg_dens) $(f_avg_svol) $(f_avg_vol) $(f_avg_vpa) $(f_avg_pe)" &
+      append tg_scan_533K_to_253K_20K.dat screen no
+
+unfix           avg_temp
+unfix           avg_vol
+unfix           avg_dens
+unfix           avg_svol
+unfix           avg_vpa
+unfix           avg_pe
+unfix           npt_hold
+
+# Save structures for later tensile / creep / relaxation runs.
+write_restart   restart.tg_${cur_T}K
+write_data      pmma_tg_${cur_T}K.data
+
+print "${cur_T} restart.tg_${cur_T}K pmma_tg_${cur_T}K.data" &
+      append tg_point_files_533K_to_253K_20K.dat screen no
+
+next            hot_T
+next            cur_T
+jump            SELF tg_step
+
+print "=== Tg scan completed ==="
+print "Data file: tg_scan_533K_to_253K_20K.dat"
+print "Point files: tg_point_files_533K_to_253K_20K.dat"
+print "Post-process: python analyze_tg_scan.py tg_scan_533K_to_253K_20K.dat"

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "frozen": true,
+  "selection_scope": "all 21 development conditions; critical frames across all temperatures and stresses",
+  "selection_rule": "a-priori central member of each symmetric sensitivity range; no constitutive-fit error used",
+  "voxel_size_A": 1.5,
+  "probe_radius_A": 0.5,
+  "minimum_void_volume_A3": 27.0,
+  "slice_count": 32,
+  "exclusion_radius_ratio": 0.5,
+  "connectivity_3d": 6,
+  "connectivity_2d": 4,
+  "formal_frame_stride": 1,
+  "formal_time_window": "start_through_frame_nearest_tc",
+  "parameter_stability_pass": false,
+  "evidence_assessment": "insufficient_parameter_stability",
+  "sensitivity_diagnostics": {
+    "voxel_size_A": {
+      "omega": {
+        "median_absolute_relative_change": 0.039635409463525395,
+        "p95_absolute_relative_change": 0.08030355061745609,
+        "maximum_absolute_relative_change": 0.08981298342925734,
+        "minimum_spearman_rank_correlation": 0.9979784174710288
+      },
+      "phi_v": {
+        "median_absolute_relative_change": 0.040576218567438774,
+        "p95_absolute_relative_change": 0.07859276943900523,
+        "maximum_absolute_relative_change": 0.08264470666481075,
+        "minimum_spearman_rank_correlation": 0.998348566384784
+      },
+      "N_A_per_A2": {
+        "median_absolute_relative_change": 0.1768052227586841,
+        "p95_absolute_relative_change": 0.25058081646199803,
+        "maximum_absolute_relative_change": 0.25749145924841366,
+        "minimum_spearman_rank_correlation": 0.9621024458301302
+      },
+      "r_v_A": {
+        "median_absolute_relative_change": 0.06866758694251322,
+        "p95_absolute_relative_change": 0.08590722535535426,
+        "maximum_absolute_relative_change": 0.11312541783710445,
+        "minimum_spearman_rank_correlation": 0.9519091142051764
+      },
+      "largest_void_equivalent_radius_A": {
+        "median_absolute_relative_change": 0.16477126024431382,
+        "p95_absolute_relative_change": 0.9227807232317481,
+        "maximum_absolute_relative_change": 1.509175721314391,
+        "minimum_spearman_rank_correlation": 0.9669143817089491
+      }
+    },
+    "probe_radius_A": {
+      "omega": {
+        "median_absolute_relative_change": 0.44196388878229853,
+        "p95_absolute_relative_change": 0.7504308603859599,
+        "maximum_absolute_relative_change": 0.7688350234974038,
+        "minimum_spearman_rank_correlation": 0.9988895532587342
+      },
+      "phi_v": {
+        "median_absolute_relative_change": 0.4409827471315235,
+        "p95_absolute_relative_change": 0.7482795099471272,
+        "maximum_absolute_relative_change": 0.7722256703078451,
+        "minimum_spearman_rank_correlation": 0.9988895532587342
+      },
+      "N_A_per_A2": {
+        "median_absolute_relative_change": 0.38063748017163157,
+        "p95_absolute_relative_change": 0.6005409679165781,
+        "maximum_absolute_relative_change": 0.634656957560587,
+        "minimum_spearman_rank_correlation": 0.6641895162438427
+      },
+      "r_v_A": {
+        "median_absolute_relative_change": 0.04011359120243197,
+        "p95_absolute_relative_change": 0.13561485362625186,
+        "maximum_absolute_relative_change": 0.20328063150533682,
+        "minimum_spearman_rank_correlation": 0.9746590359044447
+      },
+      "largest_void_equivalent_radius_A": {
+        "median_absolute_relative_change": 0.3837489196618125,
+        "p95_absolute_relative_change": 2.242450142085051,
+        "maximum_absolute_relative_change": 4.648665539375951,
+        "minimum_spearman_rank_correlation": 0.9739472110702999
+      }
+    },
+    "minimum_void_volume_A3": {
+      "omega": {
+        "median_absolute_relative_change": 0.08703563591333163,
+        "p95_absolute_relative_change": 0.19608233092636781,
+        "maximum_absolute_relative_change": 0.21432044425109414,
+        "minimum_spearman_rank_correlation": 0.9989180262520999
+      },
+      "phi_v": {
+        "median_absolute_relative_change": 0.08671422861454417,
+        "p95_absolute_relative_change": 0.19271992624050127,
+        "maximum_absolute_relative_change": 0.21394612711022837,
+        "minimum_spearman_rank_correlation": 0.9989749722388316
+      },
+      "N_A_per_A2": {
+        "median_absolute_relative_change": 0.23560538202105202,
+        "p95_absolute_relative_change": 0.39600658043624837,
+        "maximum_absolute_relative_change": 0.4415746956422801,
+        "minimum_spearman_rank_correlation": 0.9063523248199084
+      },
+      "r_v_A": {
+        "median_absolute_relative_change": 0.06285795003157318,
+        "p95_absolute_relative_change": 0.09489355631783501,
+        "maximum_absolute_relative_change": 0.11723864552810195,
+        "minimum_spearman_rank_correlation": 0.9841405426952536
+      },
+      "largest_void_equivalent_radius_A": {
+        "median_absolute_relative_change": 0.0,
+        "p95_absolute_relative_change": 0.0,
+        "maximum_absolute_relative_change": 0.0,
+        "minimum_spearman_rank_correlation": 1.0
+      }
+    },
+    "slice_count": {
+      "omega": {
+        "median_absolute_relative_change": 0.004457962190039808,
+        "p95_absolute_relative_change": 0.01805589908483844,
+        "maximum_absolute_relative_change": 0.03712251087959928,
+        "minimum_spearman_rank_correlation": 0.9976367415506393
+      },
+      "phi_v": {
+        "median_absolute_relative_change": 0.0,
+        "p95_absolute_relative_change": 0.0,
+        "maximum_absolute_relative_change": 0.0,
+        "minimum_spearman_rank_correlation": 1.0
+      },
+      "N_A_per_A2": {
+        "median_absolute_relative_change": 0.00816684626677321,
+        "p95_absolute_relative_change": 0.02760596932632888,
+        "maximum_absolute_relative_change": 0.04170784740067211,
+        "minimum_spearman_rank_correlation": 0.9766236724466844
+      },
+      "r_v_A": {
+        "median_absolute_relative_change": 0.005297702864869605,
+        "p95_absolute_relative_change": 0.02006613722763597,
+        "maximum_absolute_relative_change": 0.026660987018918742,
+        "minimum_spearman_rank_correlation": 0.9720679935081574
+      },
+      "largest_void_equivalent_radius_A": {
+        "median_absolute_relative_change": 0.0,
+        "p95_absolute_relative_change": 0.0,
+        "maximum_absolute_relative_change": 0.0,
+        "minimum_spearman_rank_correlation": 1.0
+      }
+    }
+  },
+  "constitutive_fit_used_for_selection": false,
+  "temperature_multiplier_model_used": false
+}
